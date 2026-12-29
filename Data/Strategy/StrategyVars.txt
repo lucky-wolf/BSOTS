@@ -41,10 +41,10 @@ TRADE_ROUTE_REQ_IMPPOPULATION		500000000	// 1 trade route / y imperials (round u
 TRADE_ROUTE_REQ_TRADERATE			0.1			// How much production is required per trade route???
 TRADE_ROUTE_OWNERS_SHARE			0.8			// foreign trade: how much goes to owner of route (remainder goes to foreign power)
 TRADE_ROUTE_MIN_INCOME				2500
-TRADE_ROUTE_INCOME_PERFREIGHTER_DE	10000		// freighters are Morrigi-only now
-TRADE_ROUTE_INCOME_PERFREIGHTER_CR	10000
-TRADE_ROUTE_INCOME_PERFREIGHTER_CRQ	10000		// Q-Freighters exist, but are a straight-up upgrade with more weapons - no other effects
-TRADE_ROUTE_MAX_FREIGHTERS			1			// sick to goddamn death of buildng freighters!!!
+TRADE_ROUTE_INCOME_PERFREIGHTER_DE	5000		// small and Q-Small: all races except Zuul; big freighters (CR, CRQ) are Morrigi-only
+TRADE_ROUTE_INCOME_PERFREIGHTER_CR	15000		// Mega (Morrigi only): covers its higher build cost and maintenance
+TRADE_ROUTE_INCOME_PERFREIGHTER_CRQ	15000		// Q-Mega (Morrigi only): earns the same as Mega, costs more, but carries more weapons
+TRADE_ROUTE_MAX_FREIGHTERS			5			// was 1 in BSOTS; income above is per freighter
 TRADE_ROUTE_STARTUP_INCOME			2500
 TRADE_ROUTE_STARTUP_TURNS			3
 TRADE_ROUTE_FREIGHTER_WARNING_TURNS 10			// Warn player every 10th turn that his trade lanes are less than full

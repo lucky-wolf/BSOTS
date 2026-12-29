@@ -7,8 +7,8 @@ shipsection
 	section_class			cruiser
 	health					4000
 	mass					2200
-	cost					70000
-	maintenance_cost		3000
+	cost					15000
+	maintenance_cost		1000
 	cpoints					1152
 	crew					6
 

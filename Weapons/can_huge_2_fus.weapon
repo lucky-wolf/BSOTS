@@ -56,15 +56,15 @@ weapon
 		{
 			pb_range		500		// 20% of range
 			pb_range_dev	3
-			pb_range_dam	150
+			pb_range_dam	180
 
 			eff_range		1750	// 70% of range
 			eff_range_dev	4
-			eff_range_dam	250
+			eff_range_dam	300
 
 			max_range		2500
 			max_range_dev	5
-			max_range_dam	150
+			max_range_dam	180
 		}
 
 		dam_pop							8202
@@ -72,7 +72,7 @@ weapon
 		dam_terra						0.000019
 	}
 
-	dam_est			650
+	dam_est			420
 
 	rating_frate	5
 	rating_dam		8

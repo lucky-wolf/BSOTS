@@ -101,7 +101,7 @@ shipsection
 		{
 			node LightGunNode05
 			min_azimuth -10
-			min_azimuth 130
+			max_azimuth 130
 			min_inclination 15
 			max_inclination 90
 			home_inclination 0
@@ -111,7 +111,7 @@ shipsection
 		{
 			node LightGunNode04
 			min_azimuth -10
-			min_azimuth 130
+			max_azimuth 130
 			min_inclination 15
 			max_inclination 90
 			home_inclination 0
@@ -127,7 +127,7 @@ shipsection
 		{
 			node LightGunNode03
 			min_azimuth -10
-			min_azimuth 130
+			max_azimuth 130
 			min_inclination 15
 			max_inclination 90
 			home_inclination 0
@@ -137,7 +137,7 @@ shipsection
 		{
 			node LightGunNode06
 			min_azimuth -10
-			min_azimuth 130
+			max_azimuth 130
 			min_inclination 15
 			max_inclination 90
 			home_inclination 0

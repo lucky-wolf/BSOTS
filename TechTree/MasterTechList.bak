@@ -780,7 +780,7 @@ tech
 	}
 	weapon
 	{
-		filename  "Weapons/min_3_am_implo.weapon"
+		filename  "Weapons/min_3_am_mplo.weapon"
 	}
 }
 
@@ -1094,7 +1094,7 @@ tech
 	requires	GRP_DECRDN
 
 	allows		"WEP_DualMsl	RP:30000	Human:80 	Zuul:40 	Hiver:80 	Tarkas:80 	Liir:40 	Morrigi:80"
-	allows		"DRV_SmMis		RP:12000	Human:80 	Zuul:40 	Hiver:80 	Tarkas:90 	Liir:40 	Morrigi:80"
+	allows		"WEP_SmMis		RP:12000	Human:80 	Zuul:40 	Hiver:80 	Tarkas:90 	Liir:40 	Morrigi:80"
 
 	ship
 	{
@@ -1204,7 +1204,7 @@ tech
 	}
 	weapon
 	{
-		filename  "Weapons/mis_special_cor_nano.weapon"
+		filename  "Weapons/mis_special_cor.weapon"
 	}
 }
 

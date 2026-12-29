@@ -1,7 +1,7 @@
 shipsection
 {
-	model					Species/Morrigi/art/sections/DroneHeavy.X
-	dam_model				Species/Morrigi/art/sections/DroneHeavy.X
+	model					Species/Morrigi/art/sections/DroneAdvanced.X
+	dam_model				Species/Morrigi/art/sections/DroneAdvanced.X
 	entity_class			"DroneRider"
 
 	requires				DRN_AdvFrm

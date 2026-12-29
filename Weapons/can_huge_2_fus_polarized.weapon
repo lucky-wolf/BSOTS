@@ -13,7 +13,7 @@ weapon
 
 	requires					WEP_PolFus
 	requires					WEP_DualFusCan
-	cost						27000	// 3x
+	cost						9000	// 3x
 
 	burst_volleys				1
 	recharge_time				8		// 1.33
@@ -61,15 +61,15 @@ weapon
 		{
 			pb_range		500		// 20% of range
 			pb_range_dev	3
-			pb_range_dam	120		// .8 fusion
+			pb_range_dam	144		// .8 fusion
 
 			eff_range		1750	// 70% of range
 			eff_range_dev	4
-			eff_range_dam	200
+			eff_range_dam	240
 
 			max_range		2500
 			max_range_dev	5
-			max_range_dam	120
+			max_range_dam	144
 		}
 
 		ricochet_mod					-2.0
@@ -81,7 +81,7 @@ weapon
 		dam_terra						0.000019
 	}
 
-	dam_est			600
+	dam_est			340
 
 	rating_frate	5
 	rating_dam		7

@@ -1330,6 +1330,7 @@ TECHICON_IND_MagLat,TechTree\MagnoCeramic.tga,0,0,64,64
 TECHICON_IND_MegFrght,TechTree\mega_freighters.tga,0,0,64,64
 TECHICON_IND_MltFlg,TechTree\MultiFlagship.tga,0,0,64,64
 TECHICON_IND_ModCon,TechTree\modular_construction.tga,0,0,64,64
+TECHICON_IND_QSmall,TechTree\q_small.tga,0,0,64,64
 TECHICON_IND_MsMine,TechTree\MegaMining.tga,0,0,64,64
 TECHICON_IND_OrbDry,TechTree\OrbitalDryDocks.tga,0,0,64,64
 TECHICON_IND_OrbFound,TechTree\OrbitalFoundries.tga,0,0,64,64
@@ -1707,6 +1708,7 @@ TECHSHIP_DEFission_Cutter,TechTree\ShipArt\%s_DECRDN_Engine.tga,0,0,256,128
 TECHSHIP_DEFissionHyperdrive,TechTree\ShipArt\%s_DECRDN_Engine.tga,0,0,256,128
 TECHSHIP_DEFissionR-Node,TechTree\ShipArt\human_DECRDN_Engine.tga,0,0,256,128
 TECHSHIP_DEFreighter,TechTree\ShipArt\%s_DE_Mission.tga,0,0,256,128
+TECHSHIP_DEFreighterQ,TechTree\ShipArt\%s_DE_Mission.tga,0,0,256,128
 TECHSHIP_DEFusion,TechTree\ShipArt\%s_DECRDN_Engine.tga,0,0,256,128
 TECHSHIP_DEFusion_Carver,TechTree\ShipArt\%s_DECRDN_Engine.tga,0,0,256,128
 TECHSHIP_DEFusionImpStutterWarp,TechTree\ShipArt\%s_DECRDN_Engine.tga,0,0,256,128

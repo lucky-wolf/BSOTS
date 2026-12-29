@@ -2860,8 +2860,10 @@ TECHDESC_IND_TrkStl,This brings eons of Tarkasian mastery of steel and armor all
 TECHNAME_IND_HrdElec,Hardened Electronics
 TECHDESC_IND_HrdElec,"Ship construction techniques that created more substantial hardwalls against electron flow through the ships hull. This reduces the time it takes to recover from EMP weaponry by 50% as well as reducing the damage taken from emitter and disruptor class weapons by 50%."
 TECHNAME_IND_MegFrght,Mega-Freighters
-TECHDESC_IND_MegFrght,The ability to build large sized freighters for inter-empire trade results in about a 25% increase in profits. Morrigi only.
-TECHNAME_IND_ModCon,Q-Ship Construction
+TECHDESC_IND_MegFrght,"The ability to build large sized freighters for inter-empire trade. On a trade route each one earns 15000 per turn, against 5000 for a standard freighter. Morrigi only."
+TECHNAME_IND_QSmall,Q-Small Construction
+TECHDESC_IND_QSmall,"Applies military construction doctrine to the standard star freighter. Allows the Q-Small, which carries the same cargo but hides extra turrets for point defence and another medium gun."
+TECHNAME_IND_ModCon,Q-Mega Construction
 TECHDESC_IND_ModCon,"This technology takes military construction doctrines and applies it to trade ships allowing for designs with more powerful weapons hidden on them to stop potential economic raiders."
 TECHNAME_IND_DSCon,Deep Space Constructors
 TECHDESC_IND_DSCon,"The creation of highly specialized deep space constructor ships for the building of structures beyond planetary orbit. Marks the dawn of a new age for our empire!"
@@ -3026,7 +3028,7 @@ TECHDESC_WEP_SmMis,Smaller version of the standard warhead missile for a small m
 TECHNAME_WEP_DualSmMis,Dual Small Missile Launcher
 TECHDESC_WEP_DualSmMis,Dual small missile launcher
 TECHNAME_WEP_FMsl,Fast Missiles
-TECHDESC_WEP_FMsl,"A faster version of missiles which come with a faster turret, offering greater chances to get through point defense due to speed and overwhelming numbers. Can also catch targets that could outrun the slower, standard missiles.
+TECHDESC_WEP_FMsl,"A faster version of missiles which come with a faster turret, offering greater chances to get through point defense due to speed and overwhelming numbers. Can also catch targets that could outrun the slower, standard missiles."
 TECHNAME_WEP_CorMsl,Corrosive Missile
 TECHDESC_WEP_CorMsl,A large missile capable of dispersing a cloud of powerful molecular acid contained in mini-spheres that bind to a passing ship's hull and eat into it causing damage over time. Requires a large turret mount.
 TECHNAME_WEP_NanMsl,Nanite Missile
@@ -3332,14 +3334,14 @@ SECTIONNAME_CRAntimatterH-Node,"Harmonic Node Ring, Antimatter"
 SECTIONNAME_DNFusionH-Node,"Harmonic Node Ring, Fusion"
 SECTIONNAME_DNAntimatterH-Node,"Harmonic Node Ring, Antimatter"
 
-SECTIONDESC_CRAntimatterS-Node,"Using Super-string theory, the node ring drive allows a ship to access a gravitational string nexus and travel faster than light to another star. This travel is faster than light but is restricted to the natural string connections between gravity nodes and these may or may not be close by in terms of the regular fabric of space-time."
-SECTIONDESC_CRFissionS-Node,"Using Super-string theory, the node ring drive allows a ship to access a gravitational string nexus and travel faster than light to another star. This travel is faster than light but is restricted to the natural string connections between gravity nodes and these may or may not be close by in terms of the regular fabric of space-time."
-SECTIONDESC_CRFusionS-Node,"Using Super-string theory, the node ring drive allows a ship to access a gravitational string nexus and travel faster than light to another star. This travel is faster than light but is restricted to the natural string connections between gravity nodes and these may or may not be close by in terms of the regular fabric of space-time."
-SECTIONDESC_DEAntimatterS-Node,"Using Super-string theory, the node ring drive allows a ship to access a gravitational string nexus and travel faster than light to another star. This travel is faster than light but is restricted to the natural string connections between gravity nodes and these may or may not be close by in terms of the regular fabric of space-time."
-SECTIONDESC_DEFissionS-Node,"Using Super-string theory, the node ring drive allows a ship to access a gravitational string nexus and travel faster than light to another star. This travel is faster than light but is restricted to the natural string connections between gravity nodes and these may or may not be close by in terms of the regular fabric of space-time."
-SECTIONDESC_DEFusionS-Node,"Using Super-string theory, the node ring drive allows a ship to access a gravitational string nexus and travel faster than light to another star. This travel is faster than light but is restricted to the natural string connections between gravity nodes and these may or may not be close by in terms of the regular fabric of space-time."
-SECTIONDESC_DNAntimatterS-Node,"Using Super-string theory, the node ring drive allows a ship to access a gravitational string nexus and travel faster than light to another star. This travel is faster than light but is restricted to the natural string connections between gravity nodes and these may or may not be close by in terms of the regular fabric of space-time."
-SECTIONDESC_DNFusionS-Node,"Using Super-string theory, the node ring drive allows a ship to access a gravitational string nexus and travel faster than light to another star. This travel is faster than light but is restricted to the natural string connections between gravity nodes and these may or may not be close by in terms of the regular fabric of space-time."
+SECTIONDESC_CRAntimatterS-Node,"Maintenance: 3000. Using Super-string theory, the node ring drive allows a ship to access a gravitational string nexus and travel faster than light to another star. This travel is faster than light but is restricted to the natural string connections between gravity nodes and these may or may not be close by in terms of the regular fabric of space-time."
+SECTIONDESC_CRFissionS-Node,"Maintenance: 3000. Using Super-string theory, the node ring drive allows a ship to access a gravitational string nexus and travel faster than light to another star. This travel is faster than light but is restricted to the natural string connections between gravity nodes and these may or may not be close by in terms of the regular fabric of space-time."
+SECTIONDESC_CRFusionS-Node,"Maintenance: 3000. Using Super-string theory, the node ring drive allows a ship to access a gravitational string nexus and travel faster than light to another star. This travel is faster than light but is restricted to the natural string connections between gravity nodes and these may or may not be close by in terms of the regular fabric of space-time."
+SECTIONDESC_DEAntimatterS-Node,"Maintenance: 300. Using Super-string theory, the node ring drive allows a ship to access a gravitational string nexus and travel faster than light to another star. This travel is faster than light but is restricted to the natural string connections between gravity nodes and these may or may not be close by in terms of the regular fabric of space-time."
+SECTIONDESC_DEFissionS-Node,"Maintenance: 300. Using Super-string theory, the node ring drive allows a ship to access a gravitational string nexus and travel faster than light to another star. This travel is faster than light but is restricted to the natural string connections between gravity nodes and these may or may not be close by in terms of the regular fabric of space-time."
+SECTIONDESC_DEFusionS-Node,"Maintenance: 300. Using Super-string theory, the node ring drive allows a ship to access a gravitational string nexus and travel faster than light to another star. This travel is faster than light but is restricted to the natural string connections between gravity nodes and these may or may not be close by in terms of the regular fabric of space-time."
+SECTIONDESC_DNAntimatterS-Node,"Maintenance: 15000. Using Super-string theory, the node ring drive allows a ship to access a gravitational string nexus and travel faster than light to another star. This travel is faster than light but is restricted to the natural string connections between gravity nodes and these may or may not be close by in terms of the regular fabric of space-time."
+SECTIONDESC_DNFusionS-Node,"Maintenance: 15000. Using Super-string theory, the node ring drive allows a ship to access a gravitational string nexus and travel faster than light to another star. This travel is faster than light but is restricted to the natural string connections between gravity nodes and these may or may not be close by in terms of the regular fabric of space-time."
 
 SECTIONNAME_DEFissionHyperdrive,"Tau Hyperdrive, Fission"
 SECTIONNAME_DEFusionHyperdrive,"Tau Hyperdrive, Fusion"
@@ -3363,21 +3365,21 @@ SECTIONNAME_CRAntimatterWarp,"Quantum Warpdrive, Antimatter"
 SECTIONNAME_DNAntimatterWarp,"Quantum Warpdrive, Antimatter"
 SECTIONNAME_CRAntimatterWarpAlt,"Quantum Warpdrive, Antimatter (PD)"
 
-SECTIONDESC_DEFissionHyperdrive,The ability to create a field of warped space-time that allows a ship to travel faster than the speed of light on any course.
-SECTIONDESC_DEFusionHyperdrive,The ability to create a field of warped space-time that allows a ship to travel faster than the speed of light on any course.
-SECTIONDESC_DEAntimatterHyperdrive,The ability to create a field of warped space-time that allows a ship to travel faster than the speed of light on any course.
-SECTIONDESC_CRFissionHyperdrive,The ability to create a field of warped space-time that allows a ship to travel faster than the speed of light on any course.
-SECTIONDESC_CRFusionHyperdrive,The ability to create a field of warped space-time that allows a ship to travel faster than the speed of light on any course.
-SECTIONDESC_CRAntimatterHyperdrive,The ability to create a field of warped space-time that allows a ship to travel faster than the speed of light on any course.
-SECTIONDESC_DNFusionHyperdrive,The ability to create a field of warped space-time that allows a ship to travel faster than the speed of light on any course.
-SECTIONDESC_DNAntimatterHyperdrive,The ability to create a field of warped space-time that allows a ship to travel faster than the speed of light on any course.
-SECTIONDESC_CRAntimatterShapedHyperfield,The use of an Antimatter power planet creates a greater increase in strategic range and speed than in Shaped Hyperfield Fusion designs.
-SECTIONDESC_CRAntimatterShapedHyperfieldAlt,Alternate design replacing the medium turrets with smalls for improved point defense.
-SECTIONDESC_CRFusionShapedHyperfield,A refinement in hyper field projections create an increase in strategic range and speed.
-SECTIONDESC_DEFusionShapedHyperfield,A refinement in hyper field projections create an increase in strategic range and speed.
-SECTIONDESC_DEAntimatterShapedHyperfield,The use of an Antimatter power planet creates a greater increase in strategic range and speed than in Shaped Hyperfield Fusion designs.
-SECTIONDESC_DNAntimatterShapedHyperfield,The use of an Antimatter power planet creates a greater increase in strategic range and speed than in Shaped Hyperfield Fusion designs.
-SECTIONDESC_DNFusionShapedHyperfield,A refinement in hyper field projections create an increase in strategic range and speed.
+SECTIONDESC_DEFissionHyperdrive,Maintenance: 300. The ability to create a field of warped space-time that allows a ship to travel faster than the speed of light on any course.
+SECTIONDESC_DEFusionHyperdrive,Maintenance: 300. The ability to create a field of warped space-time that allows a ship to travel faster than the speed of light on any course.
+SECTIONDESC_DEAntimatterHyperdrive,Maintenance: 300. The ability to create a field of warped space-time that allows a ship to travel faster than the speed of light on any course.
+SECTIONDESC_CRFissionHyperdrive,Maintenance: 3000. The ability to create a field of warped space-time that allows a ship to travel faster than the speed of light on any course.
+SECTIONDESC_CRFusionHyperdrive,Maintenance: 3000. The ability to create a field of warped space-time that allows a ship to travel faster than the speed of light on any course.
+SECTIONDESC_CRAntimatterHyperdrive,Maintenance: 3000. The ability to create a field of warped space-time that allows a ship to travel faster than the speed of light on any course.
+SECTIONDESC_DNFusionHyperdrive,Maintenance: 15000. The ability to create a field of warped space-time that allows a ship to travel faster than the speed of light on any course.
+SECTIONDESC_DNAntimatterHyperdrive,Maintenance: 15000. The ability to create a field of warped space-time that allows a ship to travel faster than the speed of light on any course.
+SECTIONDESC_CRAntimatterShapedHyperfield,Maintenance: 3000. The use of an Antimatter power planet creates a greater increase in strategic range and speed than in Shaped Hyperfield Fusion designs.
+SECTIONDESC_CRAntimatterShapedHyperfieldAlt,Maintenance: 3000. Alternate design replacing the medium turrets with smalls for improved point defense.
+SECTIONDESC_CRFusionShapedHyperfield,Maintenance: 3000. A refinement in hyper field projections create an increase in strategic range and speed.
+SECTIONDESC_DEFusionShapedHyperfield,Maintenance: 300. A refinement in hyper field projections create an increase in strategic range and speed.
+SECTIONDESC_DEAntimatterShapedHyperfield,Maintenance: 300. The use of an Antimatter power planet creates a greater increase in strategic range and speed than in Shaped Hyperfield Fusion designs.
+SECTIONDESC_DNAntimatterShapedHyperfield,Maintenance: 15000. The use of an Antimatter power planet creates a greater increase in strategic range and speed than in Shaped Hyperfield Fusion designs.
+SECTIONDESC_DNFusionShapedHyperfield,Maintenance: 15000. A refinement in hyper field projections create an increase in strategic range and speed.
 
 SECTIONNAME_DEFissionStutterWarp,"Stutter Warp, Fission"
 SECTIONNAME_DEFusionStutterWarp,"Stutter Warp, Fusion"
@@ -3415,23 +3417,23 @@ SECTIONNAME_DEAntimatter_Mastery,"Void Annihilator Drive, Antimatter"
 SECTIONNAME_CRAntimatter_Mastery,"Void Annihilator Drive, Antimatter"
 SECTIONNAME_DNAntimatter_Mastery,"Void Annihilator Drive, Antimatter"
 
-SECTIONDESC_DEFission_Cutter,"This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
-SECTIONDESC_DEFusion_Cutter,"This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
-SECTIONDESC_DEAntimatter_Cutter,"This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
-SECTIONDESC_CRFission_Cutter,"This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
-SECTIONDESC_CRFusion_Cutter,"This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
-SECTIONDESC_CRAntimatter_Cutter,"This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
-SECTIONDESC_DNFusion_Cutter,"This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
-SECTIONDESC_DNAntimatter_Cutter,"This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
-SECTIONDESC_DEFusion_Carver,"This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
-SECTIONDESC_DEAntimatter_Carver,"This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
-SECTIONDESC_DEAntimatter_Mastery,"This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
-SECTIONDESC_DNFusion_Carver,"This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
-SECTIONDESC_DNAntimatter_Carver,"This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
-SECTIONDESC_DNAntimatter_Mastery,"This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
-SECTIONDESC_CRAntimatter_Carver,"This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
-SECTIONDESC_CRAntimatter_Mastery,"This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
-SECTIONDESC_CRFusion_Carver,"This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
+SECTIONDESC_DEFission_Cutter,"Maintenance: 300. This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
+SECTIONDESC_DEFusion_Cutter,"Maintenance: 300. This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
+SECTIONDESC_DEAntimatter_Cutter,"Maintenance: 300. This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
+SECTIONDESC_CRFission_Cutter,"Maintenance: 3000. This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
+SECTIONDESC_CRFusion_Cutter,"Maintenance: 3000. This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
+SECTIONDESC_CRAntimatter_Cutter,"Maintenance: 3000. This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
+SECTIONDESC_DNFusion_Cutter,"Maintenance: 15000. This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
+SECTIONDESC_DNAntimatter_Cutter,"Maintenance: 15000. This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
+SECTIONDESC_DEFusion_Carver,"Maintenance: 300. This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
+SECTIONDESC_DEAntimatter_Carver,"Maintenance: 300. This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
+SECTIONDESC_DEAntimatter_Mastery,"Maintenance: 300. This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
+SECTIONDESC_DNFusion_Carver,"Maintenance: 15000. This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
+SECTIONDESC_DNAntimatter_Carver,"Maintenance: 15000. This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
+SECTIONDESC_DNAntimatter_Mastery,"Maintenance: 15000. This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
+SECTIONDESC_CRAntimatter_Carver,"Maintenance: 3000. This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
+SECTIONDESC_CRAntimatter_Mastery,"Maintenance: 3000. This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
+SECTIONDESC_CRFusion_Carver,"Maintenance: 3000. This faster than light technology pulls their ships into FTL channels using focused gravity to infinitely curve space-time, allowing them to accelerate and maneuver sub-light as well without using vented reactor plasma. "
 
 # DE Bridges
 SECTIONNAME_DEAIC,AI
@@ -3466,6 +3468,8 @@ SECTIONNAME_DESquadronCNC,"CNC, Standard"
 SECTIONNAME_DEStrikeForceCNC,"CNC, Improved"
 
 SECTIONNAME_DEColony,Colonizer
+SECTIONNAME_DEColonySuspended,"Colonizer, Suspended Animation"
+SECTIONNAMEABBR_DEColonySuspended,"Colonizer, Suspended"
 SECTIONNAME_DEGate,Gatekeeper
 SECTIONNAME_DEJammer,Jammer
 SECTIONNAME_DENodeMissile,Node Missile
@@ -3594,152 +3598,153 @@ SECTIONNAME_DNAntimatter,Antimatter
 SECTIONNAME_DNFusion,Fusion
 SECTIONNAME_DNLongRangeFusion,Long Range Fusion
 
-SECTIONDESC_CRAIC,"By placing some ship systems under AI control, the ship enjoys improved accuracy of all weapons, faster turret speed, and better thrust and turning speed.",,
-SECTIONDESC_CRAbsorber,Absorber sections are equipped with a power transducer that uses energy weapons fire to recharge on-board weapons systems.,,
-SECTIONDESC_CRAntimatter,"More efficient than Fusion or Fission drives, Antimatter engines provide the best strategic range and maneuvering speed."
-SECTIONDESC_CRAntimatterFlickerWarp,The cycling computers in this drive section are so efficient in their control of stutter teleportation that it is possible for enemy fire to pass through the ship.
-SECTIONDESC_CRAntimatterImpSW,More efficient use of the Stutter drive allows for an increase in movement near gravity wells.
-SECTIONDESC_CRAntimatterWarp,"The ultimate hyper-drive design, improving the strategic and maneuvering speed of ships."
-SECTIONDESC_CRAntimatterWarpAlt,"Alternate design replacing the medium turrets with smalls for improved point defense."
-SECTIONDESC_CRAntimatterStutterWarp,"By teleporting an entire ship an imperceptible distance, the Stutter Drive are an inertia-free drive system, limited only by the availability of power and the ability of the system to cycle."
-SECTIONDESC_CRArmadaCNC,"Advanced CnC - can command 27 destroyers, or 8 cruisers, or 2 dreadnoughts (and change)... (more for Zuul)"
-SECTIONDESC_CRAssault,This section provides a mixed barrage of forward weapons fire. These weapons systems decrease a ship's thrust and turning power.
-SECTIONDESC_CRBarrage,This section provides a mixed barrage of forward weapons fire. These weapons systems decrease a ship's thrust and turning power.
-SECTIONDESC_CRBattle,A general-purpose combat section which provides a balanced mixture of standard weapons with flexible firing arcs.
-SECTIONDESC_CRBattleBridge,This section is primarily fitted for heavy combat beam weapons. These weapons systems decrease a ship's thrust and turning power.
-SECTIONDESC_CRBiomeColonizer,"This colonizing section can carry hundreds of colonists, as well as considerable flora and fauna to aid in developing a planet. This mass makes the ship very slow and vulnerable."
-SECTIONDESC_CRBiowar,"Through research, a variety of biological agents can be developed for war, but only one system can deliver them onto an enemy world. Bio Missiles cannot sustain much damage, and should be deployed with care. Bio War sections can be re-armed between combat rounds. It may be possible to upgrade the basic engine systems through research."
-SECTIONDESC_CRBoarding,The section is designed to carry ship assault troops into battle. Once within range the troops board their assault pods and prepare to be launched against enemy large and huge starships.
-SECTIONDESC_CRCloaking,"A complex system of sensor counter-measures and light masking renders a ship effectively invisible to opponents. Cloaked ships cannot be targeted directly, so care should be taken to avoid accidentally taking fire. As well, cloaked ships cannot fire while cloaked, though scientists believe they may be able to solve this problem with research."
-SECTIONDESC_CRCommand,"The standard bridge section design."
-SECTIONDESC_CRDeepScan,"Increases the sensor range and power of a ship, revealing cloaked vessels and planetary stats."
+SECTIONDESC_CRAIC,"Maintenance: 1000. By placing some ship systems under AI control, the ship enjoys improved accuracy of all weapons, faster turret speed, and better thrust and turning speed.",,
+SECTIONDESC_CRAbsorber,Maintenance: 5000. Absorber sections are equipped with a power transducer that uses energy weapons fire to recharge on-board weapons systems.,,
+SECTIONDESC_CRAntimatter,"Maintenance: 3000. More efficient than Fusion or Fission drives, Antimatter engines provide the best strategic range and maneuvering speed."
+SECTIONDESC_CRAntimatterFlickerWarp,Maintenance: 3000. The cycling computers in this drive section are so efficient in their control of stutter teleportation that it is possible for enemy fire to pass through the ship.
+SECTIONDESC_CRAntimatterImpSW,Maintenance: 3000. More efficient use of the Stutter drive allows for an increase in movement near gravity wells.
+SECTIONDESC_CRAntimatterWarp,"Maintenance: 3000. The ultimate hyper-drive design, improving the strategic and maneuvering speed of ships."
+SECTIONDESC_CRAntimatterWarpAlt,"Maintenance: 3000. Alternate design replacing the medium turrets with smalls for improved point defense."
+SECTIONDESC_CRAntimatterStutterWarp,"Maintenance: 3000. By teleporting an entire ship an imperceptible distance, the Stutter Drive are an inertia-free drive system, limited only by the availability of power and the ability of the system to cycle."
+SECTIONDESC_CRArmadaCNC,"Maintenance: 3000. Advanced CnC - can command 27 destroyers, or 8 cruisers, or 2 dreadnoughts (and change)... (more for Zuul)"
+SECTIONDESC_CRAssault,Maintenance: 4000. This section provides a mixed barrage of forward weapons fire. These weapons systems decrease a ship's thrust and turning power.
+SECTIONDESC_CRBarrage,Maintenance: 3000. This section provides a mixed barrage of forward weapons fire. These weapons systems decrease a ship's thrust and turning power.
+SECTIONDESC_CRBattle,Maintenance: 3000. A general-purpose combat section which provides a balanced mixture of standard weapons with flexible firing arcs.
+SECTIONDESC_CRBattleBridge,Maintenance: 4000. This section is primarily fitted for heavy combat beam weapons. These weapons systems decrease a ship's thrust and turning power.
+SECTIONDESC_CRBiomeColonizer,"Maintenance: 3000. This colonizing section can carry hundreds of colonists, as well as considerable flora and fauna to aid in developing a planet. This mass makes the ship very slow and vulnerable."
+SECTIONDESC_CRBiowar,"Maintenance: 3000. Through research, a variety of biological agents can be developed for war, but only one system can deliver them onto an enemy world. Bio Missiles cannot sustain much damage, and should be deployed with care. Bio War sections can be re-armed between combat rounds. It may be possible to upgrade the basic engine systems through research."
+SECTIONDESC_CRBoarding,Maintenance: 3000. The section is designed to carry ship assault troops into battle. Once within range the troops board their assault pods and prepare to be launched against enemy large and huge starships.
+SECTIONDESC_CRCloaking,"Maintenance: 5000. A complex system of sensor counter-measures and light masking renders a ship effectively invisible to opponents. Cloaked ships cannot be targeted directly, so care should be taken to avoid accidentally taking fire. As well, cloaked ships cannot fire while cloaked, though scientists believe they may be able to solve this problem with research."
+SECTIONDESC_CRCommand,"Maintenance: 2000. The standard bridge section design."
+SECTIONDESC_CRDeepScan,"Maintenance: 4000. Increases the sensor range and power of a ship, revealing cloaked vessels and planetary stats."
 SECTIONDESC_CRDeepScanShield,"Shield Generator enhanced with Deep Scanners to reveal cloaked vessels and scan nearby space."
-SECTIONDESC_CRDefencePlatform,"Large satellites are more expensive and take longer to produce, but provide four medium turrets and an additional four light turrets for outfitting. These satellites require a size 4 or larger world."
-SECTIONDESC_CRDeflector,A deflector field generator diverts energy away from engines and uses that power to generate an electromagnetic field in front of a ship. This field attempts to deflect ballistic weapons and detonate tracking weapons before they reach the ship. The power taken from the engines causes a decrease in maneuvering speed.
-SECTIONDESC_CRExtendedRange,"By trading weapons systems and hull armor for extra fuel capacity, Scout ships can strategically travel nearly three times as far as other ship designs, making them perfect for reconnaissance and exploration."
+SECTIONDESC_CRDefencePlatform,"Maintenance: 750. Large satellites are more expensive and take longer to produce, but provide four medium turrets and an additional four light turrets for outfitting. These satellites require a size 4 or larger world."
+SECTIONDESC_CRDeflector,Maintenance: 4500. A deflector field generator diverts energy away from engines and uses that power to generate an electromagnetic field in front of a ship. This field attempts to deflect ballistic weapons and detonate tracking weapons before they reach the ship. The power taken from the engines causes a decrease in maneuvering speed.
+SECTIONDESC_CRExtendedRange,"Maintenance: 3000. By trading weapons systems and hull armor for extra fuel capacity, Scout ships can strategically travel nearly three times as far as other ship designs, making them perfect for reconnaissance and exploration."
 SECTIONDESC_CRFireControl,"Dedicated targeting computers improve the accuracy of all ship weapons. Less effective than AI control, it is still cost effective."
-SECTIONDESC_CRFission,"The most basic power plant available in ship design. Fission ships are slow, but inexpensive."
-SECTIONDESC_CRFissionStutterWarp,"By teleporting an entire ship an imperceptible distance, the Stutter Drive are an inertia-free drive system, limited only by the availability of power and the ability of the system to cycle."
-SECTIONDESC_CRAntimatterR-Node,"Improvements to the focusing of the node drive provide an improvement to the strategic range of ships, as well as some improvement in maneuvering speed. The Antimatter engines give ships the best range out of all Resonant Node Ring equipped ships."
-SECTIONDESC_CRFissionR-Node,"Improvements to the focusing of the node drive provide an improvement to the strategic range of ships, as well as some improvement in maneuvering speed."
-SECTIONDESC_CRFusionR-Node,"Improvements to the focusing of the node drive provide an improvement to the strategic range of ships, as well as some improvement in maneuvering speed. The use of a Fusion engine to power the node drive gives the ship a greater range than the "Resonant Node Ring, Fission" engines."
-SECTIONDESC_CRFusion,"A marked improvement over Fission drives, Fusion drives provide a greater strategic range and maneuvering speed."
-SECTIONDESC_CRFusionImpStutterWarp,The cycling computers in this drive section are so efficient in their control of stutter teleportation that it is possible for enemy fire to pass through the ship.
-SECTIONDESC_CRFusionStutterWarp,"By teleporting an entire ship an imperceptible distance, the Stutter Drive are an inertia-free drive system, limited only by the availability of power and the ability of the system to cycle."
+SECTIONDESC_CRFission,"Maintenance: 3000. The most basic power plant available in ship design. Fission ships are slow, but inexpensive."
+SECTIONDESC_CRFissionStutterWarp,"Maintenance: 3000. By teleporting an entire ship an imperceptible distance, the Stutter Drive are an inertia-free drive system, limited only by the availability of power and the ability of the system to cycle."
+SECTIONDESC_CRAntimatterR-Node,"Maintenance: 3000. Improvements to the focusing of the node drive provide an improvement to the strategic range of ships, as well as some improvement in maneuvering speed. The Antimatter engines give ships the best range out of all Resonant Node Ring equipped ships."
+SECTIONDESC_CRFissionR-Node,"Maintenance: 3000. Improvements to the focusing of the node drive provide an improvement to the strategic range of ships, as well as some improvement in maneuvering speed."
+SECTIONDESC_CRFusionR-Node,"Maintenance: 3000. Improvements to the focusing of the node drive provide an improvement to the strategic range of ships, as well as some improvement in maneuvering speed. The use of a Fusion engine to power the node drive gives the ship a greater range than the "Resonant Node Ring, Fission" engines."
+SECTIONDESC_CRFusion,"Maintenance: 3000. A marked improvement over Fission drives, Fusion drives provide a greater strategic range and maneuvering speed."
+SECTIONDESC_CRFusionImpStutterWarp,Maintenance: 3000. The cycling computers in this drive section are so efficient in their control of stutter teleportation that it is possible for enemy fire to pass through the ship.
+SECTIONDESC_CRFusionStutterWarp,"Maintenance: 3000. By teleporting an entire ship an imperceptible distance, the Stutter Drive are an inertia-free drive system, limited only by the availability of power and the ability of the system to cycle."
 SECTIONDESC_CRFussionStutterWarp,The addition of a more powerful fusion power plant to the standard Stutter Warp improves the drives strategic range and speed.
-SECTIONDESC_CRGate,"Each gatekeeper deployed increases the power of the network. Like all Gates, this ship must be kept safe for two years before the brethren reinforcements can arrive. It is larger and better armed than the weaker starship gates, but that also makes it a much bigger target."
-SECTIONDESC_CRHammerHead,"This section is outfitted with additional weapons and improved maneuvering for better combat responsiveness."
-SECTIONDESC_CRLongRangeFission,More efficient use of the Fission power plant gives Hiver ships a greater strategic range.
-SECTIONDESC_CRLongRangeFusion,More efficient use of the Fusion power plant gives Hiver ships an even better strategic range.
-SECTIONDESC_CRMineLayer,"A simple weapon, mines are deployed behind a moving minelayer, and can be used to break-up incoming fleets or protect vital targets. Scientists have no shortage of ideas for new mine payloads, but only time and research will tell if any of them are viable."
-SECTIONDESC_CRMining,"The resources of unpopulated planets can be mined and transported to another planet, where they can provide a boost in production and overall resources. As expected, these ore carriers are very slow."
-SECTIONDESC_CRNodeBore,"A specialized ship design to Rend holes in space time and tunnel through node space to create artificial node lines usable by Zuul vessels using their Rip drives. Larger and more efficient than the Rip Bore ship, the artificial node lines created by this vessel are still unstable and those created by this ship will last, on average, 65 years but may collapse sooner due to excessive usage. A fleet without a Rend Bore ship will be destroyed if a line collapses on it."
-SECTIONDESC_CRAntimatterH-Node,"This drive system works on the same system improvements as "Harmonic Node Ring, Fusion", but the use of the more powerful Antimatter power plant provides the best combination strategy speed and range found in any engine design."
-SECTIONDESC_CRFusionH-Node,"Harmonic Node Ring drive systems not only increase the strategy range of ships, but improves the node jump calculations greatly, allowing ships to travel along node lines much faster."
-SECTIONDESC_CRPointDefence,"Designed specifically to provide a lot of point defense turrets."
-SECTIONDESC_CRProjector,The Artillery section is a heavily reinforced mission section dedicated to huge mount weapons.
-SECTIONDESC_CRPulsedFission,"By re-fusing drive plasma, these engines can produce extra maneuvering thrust that a Fission power plant cannot produce alone."
-SECTIONDESC_CRPulsedFissionS-Node,"By re-fusing drive plasma, these engines can produce extra maneuvering thrust that a Fission power plant cannot produce alone."
-SECTIONDESC_CRPulsedFissionR-Node,"The same plasma re-fusing found in a Pulsed Fission engine, coupled with the improved Strategic range of the Resonant Node Ring drive system."
-SECTIONDESC_CRPulsedFissionHyperdrive,"By re-fusing drive plasma, these engines can produce extra maneuvering thrust that a Fission power plant cannot produce alone."
-SECTIONDESC_CRRamscoop,"By minimizing the bridge and installing a ramscoop structure, this section can gather stellar matter for additional fuel, doubling the strategic range of a ship."
-SECTIONDESC_CRRefinery,"Besides carrying a large supply of fuel for other ships, this section can be ordered to stop in-system and convert resources in the area to fuel, replenishing its supply. Carrying this supply of fuel as well as processing equipment makes this section extremely slow and vulnerable."
-SECTIONDESC_CRRepairandSalvage,"Each salvage and repair ship can repair a certain amount of damage to other ships, per year."
-SECTIONDESC_CRScavenger,This section is designed to carry the Zuul slave disk and transport captured prisoners. It is light but durable as well. It has a capacity of 50 million slaves in cold storage.
+SECTIONDESC_CRGate,"Maintenance: 3000. Each gatekeeper deployed increases the power of the network. Like all Gates, this ship must be kept safe for two years before the brethren reinforcements can arrive. It is larger and better armed than the weaker starship gates, but that also makes it a much bigger target."
+SECTIONDESC_CRHammerHead,"Maintenance: 2500. This section is outfitted with additional weapons and improved maneuvering for better combat responsiveness."
+SECTIONDESC_CRLongRangeFission,Maintenance: 3000. More efficient use of the Fission power plant gives Hiver ships a greater strategic range.
+SECTIONDESC_CRLongRangeFusion,Maintenance: 3000. More efficient use of the Fusion power plant gives Hiver ships an even better strategic range.
+SECTIONDESC_CRMineLayer,"Maintenance: 3000. A simple weapon, mines are deployed behind a moving minelayer, and can be used to break-up incoming fleets or protect vital targets. Scientists have no shortage of ideas for new mine payloads, but only time and research will tell if any of them are viable."
+SECTIONDESC_CRMining,"Maintenance: 3000. The resources of unpopulated planets can be mined and transported to another planet, where they can provide a boost in production and overall resources. As expected, these ore carriers are very slow."
+SECTIONDESC_CRNodeBore,"Maintenance: 3000. A specialized ship design to Rend holes in space time and tunnel through node space to create artificial node lines usable by Zuul vessels using their Rip drives. Larger and more efficient than the Rip Bore ship, the artificial node lines created by this vessel are still unstable and those created by this ship will last, on average, 65 years but may collapse sooner due to excessive usage. A fleet without a Rend Bore ship will be destroyed if a line collapses on it."
+SECTIONDESC_CRAntimatterH-Node,"Maintenance: 3000. This drive system works on the same system improvements as "Harmonic Node Ring, Fusion", but the use of the more powerful Antimatter power plant provides the best combination strategy speed and range found in any engine design."
+SECTIONDESC_CRFusionH-Node,"Maintenance: 3000. Harmonic Node Ring drive systems not only increase the strategy range of ships, but improves the node jump calculations greatly, allowing ships to travel along node lines much faster."
+SECTIONDESC_CRPointDefence,"Maintenance: 3000. Designed specifically to provide a lot of point defense turrets."
+SECTIONDESC_CRProjector,Maintenance: 3000. The Artillery section is a heavily reinforced mission section dedicated to huge mount weapons.
+SECTIONDESC_CRPulsedFission,"Maintenance: 3000. By re-fusing drive plasma, these engines can produce extra maneuvering thrust that a Fission power plant cannot produce alone."
+SECTIONDESC_CRPulsedFissionS-Node,"Maintenance: 3000. By re-fusing drive plasma, these engines can produce extra maneuvering thrust that a Fission power plant cannot produce alone."
+SECTIONDESC_CRPulsedFissionR-Node,"Maintenance: 3000. The same plasma re-fusing found in a Pulsed Fission engine, coupled with the improved Strategic range of the Resonant Node Ring drive system."
+SECTIONDESC_CRPulsedFissionHyperdrive,"Maintenance: 3000. By re-fusing drive plasma, these engines can produce extra maneuvering thrust that a Fission power plant cannot produce alone."
+SECTIONDESC_CRRamscoop,"Maintenance: 3000. By minimizing the bridge and installing a ramscoop structure, this section can gather stellar matter for additional fuel, doubling the strategic range of a ship."
+SECTIONDESC_CRRefinery,"Maintenance: 3000. Besides carrying a large supply of fuel for other ships, this section can be ordered to stop in-system and convert resources in the area to fuel, replenishing its supply. Carrying this supply of fuel as well as processing equipment makes this section extremely slow and vulnerable."
+SECTIONDESC_CRRepairandSalvage,"Maintenance: 3000. Each salvage and repair ship can repair a certain amount of damage to other ships, per year."
+SECTIONDESC_CRScavenger,Maintenance: 3000. This section is designed to carry the Zuul slave disk and transport captured prisoners. It is light but durable as well. It has a capacity of 50 million slaves in cold storage.
 SECTIONDESC_CRShield,"A shield generator produces a quantum field around the ship that blocks high-energy weapons. This field can be overwhelmed by too much incoming energy – to avoid a back surge to the engines, which would result, at the very least, in the destruction of the engine section, the shields will temporarily power-down and the system is reset. It may be possible to improve the field through research."
-SECTIONDESC_CRSquadronCNC,"Standard CnC - can command 9 DE, or 3 CR, or 1 DN (more for Zuul)"
-SECTIONDESC_CRStrikeForceCNC,"Improved CnC - can command 15 DE, or 5 CR, or 1 DN (and change)... (more for Zuul)"
-SECTIONDESC_CRTorpedo,"A mission specialized in mounting as many torpedo launchers as possible on to a large starship."
-SECTIONDESC_CRTorpedoPlatform,"The Torpedo Satellite is a large satellite modified to carry multiple torpedo tubes in a defensive fire configuration and adds long-range, heavy-hitting tracking ordnance to the defense satellite arsenal. Requires size 4+ world."
-SECTIONDESC_CRWar,"In response to the development of heavier calibre weapon systems, our engineers have devised the War section to maximize their application. Based on the standard Battle section it employs fewer but larger turrets in order to bring heavier weapons to battle. The cost of these hasty modifications is a small reduction in durability, maneuverability and speed."
+SECTIONDESC_CRSquadronCNC,"Maintenance: 3000. Standard CnC - can command 9 DE, or 3 CR, or 1 DN (more for Zuul)"
+SECTIONDESC_CRStrikeForceCNC,"Maintenance: 3000. Improved CnC - can command 15 DE, or 5 CR, or 1 DN (and change)... (more for Zuul)"
+SECTIONDESC_CRTorpedo,"Maintenance: 3000. A mission specialized in mounting as many torpedo launchers as possible on to a large starship."
+SECTIONDESC_CRTorpedoPlatform,"Maintenance: 750. The Torpedo Satellite is a large satellite modified to carry multiple torpedo tubes in a defensive fire configuration and adds long-range, heavy-hitting tracking ordnance to the defense satellite arsenal. Requires size 4+ world."
+SECTIONDESC_CRWar,"Maintenance: 3000. In response to the development of heavier calibre weapon systems, our engineers have devised the War section to maximize their application. Based on the standard Battle section it employs fewer but larger turrets in order to bring heavier weapons to battle. The cost of these hasty modifications is a small reduction in durability, maneuverability and speed."
 
-SECTIONDESC_DEAIC,"By placing some ship systems under AI control, the ship enjoys improved accuracy of all weapons, faster turret speed, and better thrust and turning speed."
-SECTIONDESC_DEAbsorber,Absorber sections are equipped with a power transducer that uses energy weapons fire to recharge on-board weapons systems.
-SECTIONDESC_DEAntimatter,"More efficient than Fusion or Fission drives, Antimatter engines provide the best strategic range and maneuvering speed."
-SECTIONDESC_DEAntimatterWarp,"The ultimate hyper-drive design, improving the strategic and maneuvering speed of ships."
-SECTIONDESC_DEAntimatterFlickerWarp,The cycling computers in this drive section are so efficient in their control of stutter teleportation that it is possible for enemy fire to pass through the ship.
-SECTIONDESC_DEAntimatterImpSW,More efficient use of the Stutter drive allows for an increase in movement near gravity wells.
-SECTIONDESC_DEAntimatterStutterWarp,"By teleporting an entire ship an imperceptible distance, the Stutter Drive are an inertia-free drive system, limited only by the availability of power and the ability of the system to cycle."
-SECTIONDESC_DEArmadaCNC,"Advanced CnC - can command 27 starships, or 8 large, or 2 huge starships and change... (more for Zuul)"
-SECTIONDESC_DEAssaultShuttle,"Often a small attack shuttle can be more effective at assaulting an enemy world than a ship in orbit. However the shuttles cannot sustain much damage, and should be deployed carefully – while they are away, their carrier ships should also be careful, so they can be there to pick the shuttles up after their attack run. It may be possible to upgrade the basic engine systems through research."
-SECTIONDESC_DEBattle,A general-purpose combat section which provides a balanced mixture of standard weapons with flexible firing arcs.
-SECTIONDESC_DEBiowar,"Through research, a variety of biological agents can be developed for war, but only one system can deliver them onto an enemy world. Bio Missiles cannot sustain much damage, and should be deployed with care. Bio War sections can be re-armed between combat rounds. It may be possible to upgrade the basic engine systems through research."
-SECTIONDESC_DECloaking,"A complex system of sensor counter-measures and light masking renders a ship effectively invisible to opponents. Cloaked ships cannot be targeted directly, so care should be taken to avoid accidentally taking fire. As well, cloaked ships cannot fire while cloaked, though scientists believe they may be able to solve this problem with research."
-SECTIONDESC_DEColony,"This section can carry a few dozen colonists and their supplies to a new world. Once ordered to colonize a world, colony ships land and their materials used in the initial set-up. Scientists believe it may be possible to increase the number of on-board colonists by up to five times through suspended animation, but more research will be required first."
-SECTIONDESC_DECommand,"The standard bridge section design. No-frills, but has seen decades of service and is the least expensive section to employ in a design."
-SECTIONDESC_DEDeepScan,"Increases the sensor range and power of a ship, revealing cloaked vessels and planetary stats."
-SECTIONDESC_DEDeflector,A deflector field generator diverts energy away from engines and uses that power to generate an electromagnetic field in front of a ship. This field attempts to deflect ballistic weapons and detonate tracking weapons before they reach the ship. The power taken from the engines causes a decrease in maneuvering speed.
+SECTIONDESC_DEAIC,"Maintenance: 100. By placing some ship systems under AI control, the ship enjoys improved accuracy of all weapons, faster turret speed, and better thrust and turning speed."
+SECTIONDESC_DEAbsorber,Maintenance: 300. Absorber sections are equipped with a power transducer that uses energy weapons fire to recharge on-board weapons systems.
+SECTIONDESC_DEAntimatter,"Maintenance: 300. More efficient than Fusion or Fission drives, Antimatter engines provide the best strategic range and maneuvering speed."
+SECTIONDESC_DEAntimatterWarp,"Maintenance: 300. The ultimate hyper-drive design, improving the strategic and maneuvering speed of ships."
+SECTIONDESC_DEAntimatterFlickerWarp,Maintenance: 300. The cycling computers in this drive section are so efficient in their control of stutter teleportation that it is possible for enemy fire to pass through the ship.
+SECTIONDESC_DEAntimatterImpSW,Maintenance: 300. More efficient use of the Stutter drive allows for an increase in movement near gravity wells.
+SECTIONDESC_DEAntimatterStutterWarp,"Maintenance: 300. By teleporting an entire ship an imperceptible distance, the Stutter Drive are an inertia-free drive system, limited only by the availability of power and the ability of the system to cycle."
+SECTIONDESC_DEArmadaCNC,"Maintenance: 300. Advanced CnC - can command 27 starships, or 8 large, or 2 huge starships and change... (more for Zuul)"
+SECTIONDESC_DEAssaultShuttle,"Maintenance: 300. Often a small attack shuttle can be more effective at assaulting an enemy world than a ship in orbit. However the shuttles cannot sustain much damage, and should be deployed carefully – while they are away, their carrier ships should also be careful, so they can be there to pick the shuttles up after their attack run. It may be possible to upgrade the basic engine systems through research."
+SECTIONDESC_DEBattle,Maintenance: 300. A general-purpose combat section which provides a balanced mixture of standard weapons with flexible firing arcs.
+SECTIONDESC_DEBiowar,"Maintenance: 300. Through research, a variety of biological agents can be developed for war, but only one system can deliver them onto an enemy world. Bio Missiles cannot sustain much damage, and should be deployed with care. Bio War sections can be re-armed between combat rounds. It may be possible to upgrade the basic engine systems through research."
+SECTIONDESC_DECloaking,"Maintenance: 300. A complex system of sensor counter-measures and light masking renders a ship effectively invisible to opponents. Cloaked ships cannot be targeted directly, so care should be taken to avoid accidentally taking fire. As well, cloaked ships cannot fire while cloaked, though scientists believe they may be able to solve this problem with research."
+SECTIONDESC_DEColony,"Maintenance: 900 (Zuul 300). This section can carry a few dozen colonists and their supplies to a new world. Once ordered to colonize a world, colony ships land and their materials used in the initial set-up. Scientists believe it may be possible to increase the number of on-board colonists by up to five times through suspended animation, but more research will be required first."
+SECTIONDESC_DEColonySuspended,"Maintenance: 300. A colonizing section built around suspended animation. Sleeping colonists need far less upkeep, so this ship costs less to maintain than the standard Colonizer. It carries five times as many colonists."
+SECTIONDESC_DECommand,"Maintenance: 200. The standard bridge section design. No-frills, but has seen decades of service and is the least expensive section to employ in a design."
+SECTIONDESC_DEDeepScan,"Maintenance: 400. Increases the sensor range and power of a ship, revealing cloaked vessels and planetary stats."
+SECTIONDESC_DEDeflector,Maintenance: 300. A deflector field generator diverts energy away from engines and uses that power to generate an electromagnetic field in front of a ship. This field attempts to deflect ballistic weapons and detonate tracking weapons before they reach the ship. The power taken from the engines causes a decrease in maneuvering speed.
 SECTIONDESC_DEFireControl,"Dedicated targeting computers improve the accuracy of all ship weapons. Less effective than AI control, it is still cost effective."
-SECTIONDESC_DEFission,"The most basic power plant available in ship design. Fission ships are slow, but inexpensive."
-SECTIONDESC_DEFissionStutterWarp,"By teleporting an entire ship an imperceptible distance, the Stutter Drive are an inertia-free drive system, limited only by the availability of power and the ability of the system to cycle."
-SECTIONDESC_DEAntimatterR-Node,"Improvements to the focusing of the node drive provide an improvement to the strategic range of ships, as well as some improvement in maneuvering speed. The Antimatter engines give ships the best range out of all Resonant Node Ring equipped ships."
-SECTIONDESC_DEFissionR-Node,"Improvements to the focusing of the node drive provide an improvement to the strategic range of ships, as well as some improvement in maneuvering speed."
-SECTIONDESC_DEFusionR-Node,"Improvements to the focusing of the node drive provide an improvement to the strategic range of ships, as well as some improvement in maneuvering speed. The use of a Fusion engine to power the node drive gives the ship a greater range than the "Resonant Node Ring, Fission" engines."
-SECTIONDESC_DEFusion,"A marked improvement over Fission drives, Fusion drives provide a greater strategic range and maneuvering speed."
-SECTIONDESC_DEFusionImpStutterWarp,The cycling computers in this drive section are so efficient in their control of stutter teleportation that it is possible for enemy fire to pass through the ship.
-SECTIONDESC_DEFusionStutterWarp,"By teleporting an entire ship an imperceptible distance, the Stutter Drive are an inertia-free drive system, limited only by the availability of power and the ability of the system to cycle."
-SECTIONDESC_DEGate,"The Gatekeeper ships give the Hivers wings, allowing instant transport across the gate network. Each gate deployed increases the power of the network, allowing more ships to access the web at once. Deploying Gates takes time however, and must be kept safe for two years before the brethren reinforcements can arrive."
-SECTIONDESC_DEHammerHead,"This section is outfitted with additional weapons and improved maneuvering for better combat responsiveness."
-SECTIONDESC_DEJammer,"Sophisticated electronic warfare systems allow Jammer ships to obfuscate themselves and nearby ships on enemy sensors in combat. As well, they can mask the composition and size of fleets traveling from system to system."
-SECTIONDESC_DELongRangeFission,More efficient use of the Fission power plant gives Hiver ships a greater strategic range.
-SECTIONDESC_DELongRangeFusion,More efficient use of the Fusion power plant gives Hiver ships an even better strategic range.
-SECTIONDESC_DEMineLayer,"A simple weapon, mines are deployed behind a moving minelayer, and can be used to break-up incoming fleets or protect vital targets. Scientists have no shortage of ideas for new mine payloads, but only time and research will tell if any of them are viable."
-SECTIONDESC_DENodeBore,"A specialized ship design to tear open holes in space time and tunnel through node space to create artificial node lines usable by Zuul vessels using their Rip drives. Artificial node lines are unstable and those created by this ship will last, on average, 35 years but may collapse sooner due to excessive usage. A fleet without a NodeBore ship will be destroyed if a line collapses on it."
-SECTIONDESC_DENodeMissile,"Simple, but effective, Node Missiles are unmanned missile systems outfitted with a one-time node drive collar, allowing them to travel from one system to another, where they can be targeting on planets or large targets."
-SECTIONDESC_DEAntimatterH-Node,"This engine works on the same system improvements as "Harmonic Node Ring, Fusion", but the use of the more powerful Antimatter power plant provides the best combination strategy speed and range found in any engine design."
-SECTIONDESC_DEFusionH-Node,"Harmonic Node Ring systems not only increase the strategy range of ships, but improves the node jump calculations greatly, allowing ships to travel along node lines much faster."
-SECTIONDESC_DEPointDefence,"Designed specifically to provide large firing arcs to multiple point defense turrets, Point Defense ships aren't front-line combat vessels, but are critical support against an enemy with missile systems."
-SECTIONDESC_DEPulsedFission,"By re-fusing drive plasma, these engines can produce extra maneuvering thrust that a Fission power plant cannot produce alone."
-SECTIONDESC_DEPulsedFissionHyperdrive,"By re-fusing drive plasma, these engines can produce extra maneuvering thrust that a Fission power plant cannot produce alone."
-SECTIONDESC_DEPulsedFissionNodeBore,"A faster version of the Rip Bore, which takes advantage of Pulsed Fission technology."
-SECTIONDESC_DEPulsedFissionR-Node,"The same plasma re-fusing found in a Pulsed Fission engine, coupled with the improved Strategic range of the Resonant Node Ring drive system."
-SECTIONDESC_DEPulsedFissionS-Node,"By re-fusing drive plasma, these engines can produce extra maneuvering thrust that a Fission power plant cannot produce alone."
-SECTIONDESC_DERamScoop,"By minimizing the bridge and installing a ramscoop structure, this section can gather stellar matter for additional fuel, doubling the strategic range of a ship."
-SECTIONDESC_DERefuel,"The strategic range of ships can be increased greatly when a Tanker ship is included in modest sized fleets. Tanker sections are extremely vulnerable however. Given their cost and their lack of offensive capabilities, Tankers should be sent into the field with care."
-SECTIONDESC_DERepair,"Each salvage and repair ship can repair a certain amount of damage to other ships, per year."
-SECTIONDESC_DESatellite,"Standard satellites are inexpensive to produce and can be built and deployed quickly. Two large turrets are common to all designs, but four light turrets can be outfitted as required."
-SECTIONDESC_DEMinelayerSatellite,"A variation on a standard satellite that replaces the two large weapons with a single minelayer. This creates a web of mines surrounding your world when attacked."
-SECTIONDESC_DEScout,"By trading weapons systems and hull armor for extra fuel capacity, Scout ships can strategically travel nearly three times as far as other ship designs, making them perfect for reconnaissance and exploration."
+SECTIONDESC_DEFission,"Maintenance: 300. The most basic power plant available in ship design. Fission ships are slow, but inexpensive."
+SECTIONDESC_DEFissionStutterWarp,"Maintenance: 300. By teleporting an entire ship an imperceptible distance, the Stutter Drive are an inertia-free drive system, limited only by the availability of power and the ability of the system to cycle."
+SECTIONDESC_DEAntimatterR-Node,"Maintenance: 300. Improvements to the focusing of the node drive provide an improvement to the strategic range of ships, as well as some improvement in maneuvering speed. The Antimatter engines give ships the best range out of all Resonant Node Ring equipped ships."
+SECTIONDESC_DEFissionR-Node,"Maintenance: 300. Improvements to the focusing of the node drive provide an improvement to the strategic range of ships, as well as some improvement in maneuvering speed."
+SECTIONDESC_DEFusionR-Node,"Maintenance: 300. Improvements to the focusing of the node drive provide an improvement to the strategic range of ships, as well as some improvement in maneuvering speed. The use of a Fusion engine to power the node drive gives the ship a greater range than the "Resonant Node Ring, Fission" engines."
+SECTIONDESC_DEFusion,"Maintenance: 300. A marked improvement over Fission drives, Fusion drives provide a greater strategic range and maneuvering speed."
+SECTIONDESC_DEFusionImpStutterWarp,Maintenance: 300. The cycling computers in this drive section are so efficient in their control of stutter teleportation that it is possible for enemy fire to pass through the ship.
+SECTIONDESC_DEFusionStutterWarp,"Maintenance: 300. By teleporting an entire ship an imperceptible distance, the Stutter Drive are an inertia-free drive system, limited only by the availability of power and the ability of the system to cycle."
+SECTIONDESC_DEGate,"Maintenance: 300. The Gatekeeper ships give the Hivers wings, allowing instant transport across the gate network. Each gate deployed increases the power of the network, allowing more ships to access the web at once. Deploying Gates takes time however, and must be kept safe for two years before the brethren reinforcements can arrive."
+SECTIONDESC_DEHammerHead,"Maintenance: 250. This section is outfitted with additional weapons and improved maneuvering for better combat responsiveness."
+SECTIONDESC_DEJammer,"Maintenance: 300. Sophisticated electronic warfare systems allow Jammer ships to obfuscate themselves and nearby ships on enemy sensors in combat. As well, they can mask the composition and size of fleets traveling from system to system."
+SECTIONDESC_DELongRangeFission,Maintenance: 300. More efficient use of the Fission power plant gives Hiver ships a greater strategic range.
+SECTIONDESC_DELongRangeFusion,Maintenance: 300. More efficient use of the Fusion power plant gives Hiver ships an even better strategic range.
+SECTIONDESC_DEMineLayer,"Maintenance: 300. A simple weapon, mines are deployed behind a moving minelayer, and can be used to break-up incoming fleets or protect vital targets. Scientists have no shortage of ideas for new mine payloads, but only time and research will tell if any of them are viable."
+SECTIONDESC_DENodeBore,"Maintenance: 300. A specialized ship design to tear open holes in space time and tunnel through node space to create artificial node lines usable by Zuul vessels using their Rip drives. Artificial node lines are unstable and those created by this ship will last, on average, 35 years but may collapse sooner due to excessive usage. A fleet without a NodeBore ship will be destroyed if a line collapses on it."
+SECTIONDESC_DENodeMissile,"Maintenance: 300. Simple, but effective, Node Missiles are unmanned missile systems outfitted with a one-time node drive collar, allowing them to travel from one system to another, where they can be targeting on planets or large targets."
+SECTIONDESC_DEAntimatterH-Node,"Maintenance: 300. This engine works on the same system improvements as "Harmonic Node Ring, Fusion", but the use of the more powerful Antimatter power plant provides the best combination strategy speed and range found in any engine design."
+SECTIONDESC_DEFusionH-Node,"Maintenance: 300. Harmonic Node Ring systems not only increase the strategy range of ships, but improves the node jump calculations greatly, allowing ships to travel along node lines much faster."
+SECTIONDESC_DEPointDefence,"Maintenance: 300. Designed specifically to provide large firing arcs to multiple point defense turrets, Point Defense ships aren't front-line combat vessels, but are critical support against an enemy with missile systems."
+SECTIONDESC_DEPulsedFission,"Maintenance: 300. By re-fusing drive plasma, these engines can produce extra maneuvering thrust that a Fission power plant cannot produce alone."
+SECTIONDESC_DEPulsedFissionHyperdrive,"Maintenance: 300. By re-fusing drive plasma, these engines can produce extra maneuvering thrust that a Fission power plant cannot produce alone."
+SECTIONDESC_DEPulsedFissionNodeBore,"Maintenance: 300. A faster version of the Rip Bore, which takes advantage of Pulsed Fission technology."
+SECTIONDESC_DEPulsedFissionR-Node,"Maintenance: 300. The same plasma re-fusing found in a Pulsed Fission engine, coupled with the improved Strategic range of the Resonant Node Ring drive system."
+SECTIONDESC_DEPulsedFissionS-Node,"Maintenance: 300. By re-fusing drive plasma, these engines can produce extra maneuvering thrust that a Fission power plant cannot produce alone."
+SECTIONDESC_DERamScoop,"Maintenance: 300. By minimizing the bridge and installing a ramscoop structure, this section can gather stellar matter for additional fuel, doubling the strategic range of a ship."
+SECTIONDESC_DERefuel,"Maintenance: 300. The strategic range of ships can be increased greatly when a Tanker ship is included in modest sized fleets. Tanker sections are extremely vulnerable however. Given their cost and their lack of offensive capabilities, Tankers should be sent into the field with care."
+SECTIONDESC_DERepair,"Maintenance: 300. Each salvage and repair ship can repair a certain amount of damage to other ships, per year."
+SECTIONDESC_DESatellite,"Maintenance: 250. Standard satellites are inexpensive to produce and can be built and deployed quickly. Two large turrets are common to all designs, but four light turrets can be outfitted as required."
+SECTIONDESC_DEMinelayerSatellite,"Maintenance: 250. A variation on a standard satellite that replaces the two large weapons with a single minelayer. This creates a web of mines surrounding your world when attacked."
+SECTIONDESC_DEScout,"Maintenance: 300. By trading weapons systems and hull armor for extra fuel capacity, Scout ships can strategically travel nearly three times as far as other ship designs, making them perfect for reconnaissance and exploration."
 SECTIONDESC_DEShield,"A shield generator produces a quantum field around the ship that blocks high-energy weapons. This field can be overwhelmed by too much incoming energy – to avoid a back surge to the engines, which would result, at the very least, in the destruction of the engine section, the shields will temporarily power-down and the system is reset. It may be possible to improve the field through research."
-SECTIONDESC_DESpinalMount,"Destroyers simply aren't big enough to be outfitted with heavy beam weapons, but by devoting an entire section, these ships can wield a single heavy beam weapon. There is a trade-off, as smaller, flexible weapon systems are exchanged for a single, devastating attack."
-SECTIONDESC_DESquadronCNC,"Standard CnC - can command 9 DE, or 3 CR, or 1 DN (more for Zuul)"
-SECTIONDESC_DEStrikeForceCNC,"Improved CnC - can command 15 DE, or 5 CR, or 1 DN (and change)... (more for Zuul)"
-SECTIONDESC_DETorpedo,"Destroyers simply aren't big enough to be outfitted with torpedo bays, but by devoting an entire section, a destroyer can house a single torpedo system. Like all torpedo ships, they are best deployed just outside of range of front-line combat vessels."
-SECTIONDESC_DEWar,"In response to the development of heavier calibre weapon systems, our engineers have devised the War section to maximize their use. Based on the standard Battle section it employs fewer but larger turrets in order to bring heavier weapons to battle. The cost of these hasty modifications is a small reduction in durability, maneuverability and speed."
-SECTIONDESC_DEWildWeasel,"On-board EW systems work not to hide this ship, but rather to make it the most obvious target in combat for all tracking-weapons, drawing them away from fleet-critical ships."
-SECTIONDESC_DEWraith,"The Wraith Abductor is a specialized assault vessel designed for both light FTL travel via node lines and atmospheric assaults and landings. Wraiths can be commanded to enter the atmosphere in the same way assault shuttles can but will also return from a successful run with 50,000 slaves aboard in cold storage. Zuul soldiers that fall during the assault release their young, creating an infection of Zuul spawn that continues to kill population after the Wraiths have withdrawn."
+SECTIONDESC_DESpinalMount,"Maintenance: 300. Destroyers simply aren't big enough to be outfitted with heavy beam weapons, but by devoting an entire section, these ships can wield a single heavy beam weapon. There is a trade-off, as smaller, flexible weapon systems are exchanged for a single, devastating attack."
+SECTIONDESC_DESquadronCNC,"Maintenance: 300. Standard CnC - can command 9 DE, or 3 CR, or 1 DN (more for Zuul)"
+SECTIONDESC_DEStrikeForceCNC,"Maintenance: 300. Improved CnC - can command 15 DE, or 5 CR, or 1 DN (and change)... (more for Zuul)"
+SECTIONDESC_DETorpedo,"Maintenance: 300. Destroyers simply aren't big enough to be outfitted with torpedo bays, but by devoting an entire section, a destroyer can house a single torpedo system. Like all torpedo ships, they are best deployed just outside of range of front-line combat vessels."
+SECTIONDESC_DEWar,"Maintenance: 300. In response to the development of heavier calibre weapon systems, our engineers have devised the War section to maximize their use. Based on the standard Battle section it employs fewer but larger turrets in order to bring heavier weapons to battle. The cost of these hasty modifications is a small reduction in durability, maneuverability and speed."
+SECTIONDESC_DEWildWeasel,"Maintenance: 300. On-board EW systems work not to hide this ship, but rather to make it the most obvious target in combat for all tracking-weapons, drawing them away from fleet-critical ships."
+SECTIONDESC_DEWraith,"Maintenance: 300. The Wraith Abductor is a specialized assault vessel designed for both light FTL travel via node lines and atmospheric assaults and landings. Wraiths can be commanded to enter the atmosphere in the same way assault shuttles can but will also return from a successful run with 50,000 slaves aboard in cold storage. Zuul soldiers that fall during the assault release their young, creating an infection of Zuul spawn that continues to kill population after the Wraiths have withdrawn."
 
-SECTIONDESC_DNAIC,"By placing some ship systems under AI control, the ship enjoys improved accuracy of all weapons, faster turret speed, and better thrust and turning speed."
-SECTIONDESC_DNAbsorber,Absorber sections are equipped with a power transducer that uses energy weapons fire to recharge on-board weapons systems.
-SECTIONDESC_DNAntimatter,"More efficient than Fusion or Fission drives, Antimatter engines provide the best strategic range and maneuvering speed."
-SECTIONDESC_DNAntimatterFlickerWarp,The cycling computers in this drive section are so efficient in their control of stutter teleportation that it is possible for some enemy fire to pass through the ship.
-SECTIONDESC_DNAntimatterImpSW,More efficient use of the Stutter drive allows for an increase in movement near gravity wells.
-SECTIONDESC_DNAntimatterStutterWarp,"By teleporting an entire ship an imperceptible distance, the Stutter Drive are an inertia-free drive system, limited only by the availability of power and the ability of the system to cycle."
-SECTIONDESC_DNAntimatterWarp,"The ultimate hyper-drive design, improving the strategic and maneuvering speed of ships."
-SECTIONDESC_DNArmadaCNC,"Advanced CnC - can command 27 stanard, or 8 large, or 2 huge starships and change... (more for Zuul)"
-SECTIONDESC_DNArmour,A general-purpose combat section which provides a balanced mixture of standard weapons with flexible firing arcs.
-SECTIONDESC_DNAssault,This section provides a mixed barrage of forward weapons fire. These weapons systems decrease a ship's thrust and turning power.
-SECTIONDESC_DNBarrage,This section provides a mixed barrage of forward weapons fire. These weapons systems decrease a ship's thrust and turning power.
-SECTIONDESC_DNBattleBridge,This section is primarily fitted for heavy combat beam weapons. These weapons systems decrease a ship's thrust and turning power.
-SECTIONDESC_DNBioWar,"Through research, a variety of biological agents can be developed for war, but only one system can deliver them onto an enemy world. Bio Missiles cannot sustain much damage, and should be deployed with care. Bio War sections can be re-armed between combat rounds. It may be possible to upgrade the basic engine systems through research."
-SECTIONDESC_DNCommand,"The basic bridge section in huge starship designs, this section provides an impressive amount of weapon banks at the least cost."
-SECTIONDESC_DNDefencePlatform,"These are huge satellites which are a serious investment in time and resources, but they offer a formidable layer of protection for a planet of size 7 or larger."
-SECTIONDESC_DNDeflector,A deflector field generator diverts energy away from engines and uses that power to generate an electromagnetic field in front of a ship. This field attempts to deflect ballistic weapons and detonate tracking weapons before they reach the ship. The power taken from the engines causes a decrease in maneuvering speed.
-SECTIONDESC_DNAntimatterR-Node,"Improvements to the focusing of the node drive provide an improvement to the strategic range of ships, as well as some improvement in maneuvering speed. The Antimatter engines give ships the best range out of all Resonant Node Ring equipped ships."
-SECTIONDESC_DNFusionR-Node,"Improvements to the focusing of the node drive provide an improvement to the strategic range of ships, as well as some improvement in maneuvering speed. The use of a Fusion engine to power the node drive gives the ship a greater range than the "Resonant Node Ring, Fission" engines."
-SECTIONDESC_DNFusion,"A marked improvement over Fission drives, Fusion drives provide a greater strategic range and maneuvering speed."
-SECTIONDESC_DNFusionImpSW,The cycling computers in this drive section are so efficient in their control of stutter teleportation that it is possible for enemy fire to pass through the ship.
-SECTIONDESC_DNFusionStutterwarp,The addition of a more powerful fusion power plant to the standard Stutter Warp improves the drives strategic range and speed.
-SECTIONDESC_DNLongRangeFusion,More efficient use of the Fusion power plant gives Hiver ships an even better strategic range.
-SECTIONDESC_DNNodeBore,"A specialized ship design to slice holes in space-time and tunnel through node space to create artificial node lines usable by Zuul vessels using their Rip drives. Larger and more efficient than the Rend Bore ship, the artificial node lines created by this vessel are still unstable and those created by this ship will last, on average, 95 years but may collapse sooner due to excessive usage. A fleet without a Radiant Bore ship will be destroyed if a line collapses on it."
-SECTIONDESC_DNAntimatterH-Node,"This engine works on the same system improvements as "Harmonic Node Ring, Fusion", but the use of the more powerful Antimatter power plant provides the best combination strategy speed and range found in any engine design."
-SECTIONDESC_DNFusionH-Node,"Harmonic Node Ring systems not only increase the strategy range of ships, but improves the node jump calculations greatly, allowing ships to travel along node lines much faster."
-SECTIONDESC_DNProjector,The Huge version of the Artillery section is a heavily reinforced mission section dedicated to huge weapon mounts.
-SECTIONDESC_DNSiegeDriver,"This gigantic mass accelerator uses asteroids to cause massive damage to big ships and planets. Well armed, but slow moving, the ship operates best with support ships."
-SECTIONDESC_DNSquadronCNC,"Standard CnC - can command 9 DE, or 3 CR, or 1 DN (more for Zuul)"
-SECTIONDESC_DNStrikeForceCNC,"Improved CnC - can command 15 DE, or 5 CR, or 1 DN (and change)... (more for Zuul)"
-SECTIONDESC_DNTorpedoPlatform,"This variant of the large satellite sacrifices some large turret capability to make room for a devastating array of torpedo tubes. Requires a world of size 7 or more."
-SECTIONDESC_DNWar,"The Boradside section is focused on heavy side-firing weapons to allow for devastating broadside attacks."
+SECTIONDESC_DNAIC,"Maintenance: 7500. By placing some ship systems under AI control, the ship enjoys improved accuracy of all weapons, faster turret speed, and better thrust and turning speed."
+SECTIONDESC_DNAbsorber,Maintenance: 25000. Absorber sections are equipped with a power transducer that uses energy weapons fire to recharge on-board weapons systems.
+SECTIONDESC_DNAntimatter,"Maintenance: 15000. More efficient than Fusion or Fission drives, Antimatter engines provide the best strategic range and maneuvering speed."
+SECTIONDESC_DNAntimatterFlickerWarp,Maintenance: 15000. The cycling computers in this drive section are so efficient in their control of stutter teleportation that it is possible for some enemy fire to pass through the ship.
+SECTIONDESC_DNAntimatterImpSW,Maintenance: 15000. More efficient use of the Stutter drive allows for an increase in movement near gravity wells.
+SECTIONDESC_DNAntimatterStutterWarp,"Maintenance: 15000. By teleporting an entire ship an imperceptible distance, the Stutter Drive are an inertia-free drive system, limited only by the availability of power and the ability of the system to cycle."
+SECTIONDESC_DNAntimatterWarp,"Maintenance: 15000. The ultimate hyper-drive design, improving the strategic and maneuvering speed of ships."
+SECTIONDESC_DNArmadaCNC,"Maintenance: 15000. Advanced CnC - can command 27 stanard, or 8 large, or 2 huge starships and change... (more for Zuul)"
+SECTIONDESC_DNArmour,Maintenance: 15000. A general-purpose combat section which provides a balanced mixture of standard weapons with flexible firing arcs.
+SECTIONDESC_DNAssault,Maintenance: 20000. This section provides a mixed barrage of forward weapons fire. These weapons systems decrease a ship's thrust and turning power.
+SECTIONDESC_DNBarrage,Maintenance: 15000. This section provides a mixed barrage of forward weapons fire. These weapons systems decrease a ship's thrust and turning power.
+SECTIONDESC_DNBattleBridge,Maintenance: 20000. This section is primarily fitted for heavy combat beam weapons. These weapons systems decrease a ship's thrust and turning power.
+SECTIONDESC_DNBioWar,"Maintenance: 15000. Through research, a variety of biological agents can be developed for war, but only one system can deliver them onto an enemy world. Bio Missiles cannot sustain much damage, and should be deployed with care. Bio War sections can be re-armed between combat rounds. It may be possible to upgrade the basic engine systems through research."
+SECTIONDESC_DNCommand,"Maintenance: 15000. The basic bridge section in huge starship designs, this section provides an impressive amount of weapon banks at the least cost."
+SECTIONDESC_DNDefencePlatform,"Maintenance: 1500. These are huge satellites which are a serious investment in time and resources, but they offer a formidable layer of protection for a planet of size 7 or larger."
+SECTIONDESC_DNDeflector,Maintenance: 22500. A deflector field generator diverts energy away from engines and uses that power to generate an electromagnetic field in front of a ship. This field attempts to deflect ballistic weapons and detonate tracking weapons before they reach the ship. The power taken from the engines causes a decrease in maneuvering speed.
+SECTIONDESC_DNAntimatterR-Node,"Maintenance: 15000. Improvements to the focusing of the node drive provide an improvement to the strategic range of ships, as well as some improvement in maneuvering speed. The Antimatter engines give ships the best range out of all Resonant Node Ring equipped ships."
+SECTIONDESC_DNFusionR-Node,"Maintenance: 15000. Improvements to the focusing of the node drive provide an improvement to the strategic range of ships, as well as some improvement in maneuvering speed. The use of a Fusion engine to power the node drive gives the ship a greater range than the "Resonant Node Ring, Fission" engines."
+SECTIONDESC_DNFusion,"Maintenance: 15000. A marked improvement over Fission drives, Fusion drives provide a greater strategic range and maneuvering speed."
+SECTIONDESC_DNFusionImpSW,Maintenance: 15000. The cycling computers in this drive section are so efficient in their control of stutter teleportation that it is possible for enemy fire to pass through the ship.
+SECTIONDESC_DNFusionStutterwarp,Maintenance: 15000. The addition of a more powerful fusion power plant to the standard Stutter Warp improves the drives strategic range and speed.
+SECTIONDESC_DNLongRangeFusion,Maintenance: 15000. More efficient use of the Fusion power plant gives Hiver ships an even better strategic range.
+SECTIONDESC_DNNodeBore,"Maintenance: 15000. A specialized ship design to slice holes in space-time and tunnel through node space to create artificial node lines usable by Zuul vessels using their Rip drives. Larger and more efficient than the Rend Bore ship, the artificial node lines created by this vessel are still unstable and those created by this ship will last, on average, 95 years but may collapse sooner due to excessive usage. A fleet without a Radiant Bore ship will be destroyed if a line collapses on it."
+SECTIONDESC_DNAntimatterH-Node,"Maintenance: 15000. This engine works on the same system improvements as "Harmonic Node Ring, Fusion", but the use of the more powerful Antimatter power plant provides the best combination strategy speed and range found in any engine design."
+SECTIONDESC_DNFusionH-Node,"Maintenance: 15000. Harmonic Node Ring systems not only increase the strategy range of ships, but improves the node jump calculations greatly, allowing ships to travel along node lines much faster."
+SECTIONDESC_DNProjector,Maintenance: 15000. The Huge version of the Artillery section is a heavily reinforced mission section dedicated to huge weapon mounts.
+SECTIONDESC_DNSiegeDriver,"Maintenance: 15000. This gigantic mass accelerator uses asteroids to cause massive damage to big ships and planets. Well armed, but slow moving, the ship operates best with support ships."
+SECTIONDESC_DNSquadronCNC,"Maintenance: 15000. Standard CnC - can command 9 DE, or 3 CR, or 1 DN (more for Zuul)"
+SECTIONDESC_DNStrikeForceCNC,"Maintenance: 15000. Improved CnC - can command 15 DE, or 5 CR, or 1 DN (and change)... (more for Zuul)"
+SECTIONDESC_DNTorpedoPlatform,"Maintenance: 1500. This variant of the large satellite sacrifices some large turret capability to make room for a devastating array of torpedo tubes. Requires a world of size 7 or more."
+SECTIONDESC_DNWar,"Maintenance: 15000. The Boradside section is focused on heavy side-firing weapons to allow for devastating broadside attacks."
 
 SECTIONNAME__Drone,Combat Drone
 SECTIONNAME__DroneHeavy,"Combat Drone, Advanced"
@@ -5022,11 +5027,13 @@ SECTIONNAME_DNSTATIONHABITAT,Habitat Station
 
 SECTIONNAME_DEFREIGHTER,Freighter
 SECTIONNAME_CRFREIGHTER,"Freighter, Mega"
-SECTIONNAME_CRFREIGHTERQ,"Freighter, Q-Ship"
+SECTIONNAME_CRFREIGHTERQ,"Freighter, Q-Mega"
+SECTIONNAME_DEFREIGHTERQ,"Freighter, Q-Small"
 
-SECTIONDESC_DEFreighter,"Star Freighters ply the trade routes between friendly stars. Each route must be serviced by a freighter to function at full capacity. Freighters are lightly armed so they can fight back but their civilian crew will surrender if their turrets are destroyed."
-SECTIONDESC_CRFreighter,"A Morrigi only version of a standard freighter. Capable of carrying more goods and therefore more profit!"
-SECTIONDESC_CRFreighterQ,"Tougher and better armed than a standard freighter, these ships can be a match for a smaller raiding party and quite a surprise for the unpreppared but are by no means a replacement for dedicated trade patrol ships."
+SECTIONDESC_DEFreighter,"Maintenance: 200. Star Freighters ply the trade routes between friendly stars. Each route must be serviced by a freighter to function at full capacity. Freighters are lightly armed so they can fight back but their civilian crew will surrender if their turrets are destroyed."
+SECTIONDESC_DEFreighterQ,"Maintenance: 200. A standard freighter with hidden teeth. It carries the same cargo as the small freighter, with four more light turrets for point defence and one more medium gun. It costs more to build."
+SECTIONDESC_CRFreighter,"Maintenance: 2000. A Morrigi only version of a standard freighter. Capable of carrying more goods and therefore more profit!"
+SECTIONDESC_CRFreighterQ,"Maintenance: 3000. Tougher and better armed than a standard freighter, these ships can be a match for a smaller raiding party and quite a surprise for the unpreppared but are by no means a replacement for dedicated trade patrol ships."
 
 COMBAT_VICTORY_CEASEFIRE_INITIATE,You have called for a ceasefire.
 COMBAT_VICTORY_CEASEFIRE_QUERY,Enemy ships have called for a ceasefire!
@@ -5187,13 +5194,13 @@ SECTIONNAMEABBR_CRConstructionSHFF,"Constructor IV"
 SECTIONNAME_CRConstructionFISW,"Constructor IV (Improved Stutter Warp)"
 SECTIONNAMEABBR_CRConstructionFISW,"Constructor IV"
 
-SECTIONDESC_DEConstruction,"While stations can operate around planets, they can't drive there, so these massive cousins to salvage and repair ships are required to build them."
-SECTIONDESC_DEPulsedFissionConstruction,"A light constructor upgraded with pusled fission drive to speed movement between systems."
-SECTIONDESC_CRConstruction,"Heavier version of a deep space constructor ship harnessing fusion reactors to triple the construction rate."
-SECTIONDESC_CRConstructionFC,"Heavy Constructor with Void Carver drive."
-SECTIONDESC_CRConstructionFISW,"Heavy Constructor with Improved Stutter Warp drive."
-SECTIONDESC_CRConstructionFNF,"Heavy Constructor with Resonant Node Ring drive."
-SECTIONDESC_CRConstructionSHFF,"Heavy Constructor with Shaped Hyperfields drive."
+SECTIONDESC_DEConstruction,"Maintenance: 2500. While stations can operate around planets, they can't drive there, so these massive cousins to salvage and repair ships are required to build them."
+SECTIONDESC_DEPulsedFissionConstruction,"Maintenance: 2500. A light constructor upgraded with pusled fission drive to speed movement between systems."
+SECTIONDESC_CRConstruction,"Maintenance: 2500. Heavier version of a deep space constructor ship harnessing fusion reactors to triple the construction rate."
+SECTIONDESC_CRConstructionFC,"Maintenance: 2500. Heavy Constructor with Void Carver drive."
+SECTIONDESC_CRConstructionFISW,"Maintenance: 2500. Heavy Constructor with Improved Stutter Warp drive."
+SECTIONDESC_CRConstructionFNF,"Maintenance: 2500. Heavy Constructor with Resonant Node Ring drive."
+SECTIONDESC_CRConstructionSHFF,"Maintenance: 2500. Heavy Constructor with Shaped Hyperfields drive."
 
 SECTIONNAME_DNStationCommand_Fore,Command Station
 SECTIONNAME_DNStationCommand_Aft,Command Station
@@ -5667,27 +5674,27 @@ SHIPBUILD_SHIP_TITLE,Construction Ships:
 SHIPBUILD_DESIGN_TITLE,Available Designs:
 SHIPBUILD_BUILD_BTN,Build
 
-SECTIONDESC_DEGravboat,"Special, single purpose ships that add to the additive gravity effects of a fleet, allowing them to move even faster in Strat movement between worlds. However, in combat, they have the opposite effect, slowing down the movement of enemy ships."
-SECTIONDESC_CRGravboat,"Special, single purpose ships that add to the additive gravity effects of a fleet, allowing them to move even faster in Strat movement between worlds. However, in combat, they have the opposite effect, slowing down the movement of enemy ships."
-SECTIONDESC_DNGravboat,"Special, single purpose ships that add to the additive gravity effects of a fleet, allowing them to move even faster in Strat movement between worlds. However, in combat, they have the opposite effect, slowing down the movement of enemy ships."
-SECTIONDESC_CRDrone,"Extremely effective in combat, Combat Drones require a mothership to carry them between systems. These Drone Carriers operate as the micro-command for the drones, acting as their launch base and giving them their orders."
-SECTIONDESC_DEDrone,"Extremely effective in combat, Combat Drones require a mothership to carry them between systems. These Drone Carriers operate as the micro-command for the drones, acting as their launch base and giving them their orders."
-SECTIONDESC_DNDrone,"Extremely effective in combat, Combat Drones require a mothership to carry them between systems. These Drone Carriers operate as the micro-command for the drones, acting as their launch base and giving them their orders."
-SECTIONDESC_DEDisruptor,"A reflector field generator diverts energy away from engines and uses that power to generate an electromagnetic field in front of a ship. This field attempts to reflect energy weapons before they reach the ship. The power taken from the engines causes a decrease in maneuvering speed."
-SECTIONDESC_CRDisruptor,"A reflector field generator diverts energy away from engines and uses that power to generate an electromagnetic field in front of a ship. This field attempts to reflect energy weapons before they reach the ship. The power taken from the engines causes a decrease in maneuvering speed."
-SECTIONDESC_DNDisruptor,"A reflector field generator diverts energy away from engines and uses that power to generate an electromagnetic field in front of a ship. This field attempts to reflect energy weapons before they reach the ship. The power taken from the engines causes a decrease in maneuvering speed."
-SECTIONDESC_CRCOL,This specialized section operates as the launch platform for various Complex Ordnance packages.
-SECTIONDESC_DNEW,"A heavy investment, this huge starship workhorse comes packed with a host of electronic warfare capabilities found in other ships, such as Deep Scans, Wild Weasels, and Jammers. What it lacks in firepower compared to its sister ships, it compensates with some very nasty surprises."
-SECTIONDESC_CREW,"A hybrid of a Point Defense mission coupled with advanced EWAR electronics. Provides deep scan capabilities, enhanced tactical scanners, jammers, and quantum chaff in a single design."
-SECTIONDESC_DNFlagship,"The Flagship of your fleets. Flagships are the most heavily armed and armored Command ships you can take into battle."
-SECTIONDESC_DNStationCommand,"A Command station functions as an immobile command and control ship. Due to improved administration, Imperial population output is +25%."
-SECTIONDESC_DNStationRepair,"A Ship Yard increases a system's ship production by 25%, increases repair capacity, and increases the amount of resources recovered post-battle"
-SECTIONDESC_DNStationScience,"Science stations provide a 5% bonus to an empire's research output. Science station bonsues are cumulative. Also offers a chance of detecting unusual types of threats before they arrive."
-SECTIONDESC_DNStationSensor,"A sensor station provides a powerful strategic sensor to the system that hosts it. With Tunneling Sensor technology, it has a chance of detecting a cloaked enemy fleet on the Galaxy Map."
-SECTIONDESC_DNStationTrade,"A Trade station adds one trade route which does not decrese system output, unlike planet based trade routes. A trade station boosts trade income by 15% for all trade in that system. The increased alien traffic provides a wealth of information to Xenotech scientists, helping to reduce the cost of researching Xenotechnologies."
-SECTIONDESC_DNStationHabitat,"A Morrigi station that provides an extra 100 million civilian and 100 million Imperial citizens a home in a system. As mentioned, this is the only station that allows multiple builds of the same type, at a single planet."
-SECTIONDESC_DEpolice,"With a growing, non-military population, positive civilian morale is aided by having patrols of peace officers. Particularly in a multi-race population, keeping the peace is sometimes just as comforting, or at least helps keep tempers calm, as keeping a system safe from attack. Police Cutters minimize the impact of morale damaging events."
-SECTIONDESC_DNGuard,"The Flagship of your fleets. Take care of it – you only can only build and maintain one at any given time. If you lose it, you can build another, but you don't want to lose it. Flagships are the most heavily armed and armored command ships you can take into battle."
+SECTIONDESC_DEGravboat,"Maintenance: 300. Special, single purpose ships that add to the additive gravity effects of a fleet, allowing them to move even faster in Strat movement between worlds. However, in combat, they have the opposite effect, slowing down the movement of enemy ships."
+SECTIONDESC_CRGravboat,"Maintenance: 3000. Special, single purpose ships that add to the additive gravity effects of a fleet, allowing them to move even faster in Strat movement between worlds. However, in combat, they have the opposite effect, slowing down the movement of enemy ships."
+SECTIONDESC_DNGravboat,"Maintenance: 15000. Special, single purpose ships that add to the additive gravity effects of a fleet, allowing them to move even faster in Strat movement between worlds. However, in combat, they have the opposite effect, slowing down the movement of enemy ships."
+SECTIONDESC_CRDrone,"Maintenance: 3000. Extremely effective in combat, Combat Drones require a mothership to carry them between systems. These Drone Carriers operate as the micro-command for the drones, acting as their launch base and giving them their orders."
+SECTIONDESC_DEDrone,"Maintenance: 300. Extremely effective in combat, Combat Drones require a mothership to carry them between systems. These Drone Carriers operate as the micro-command for the drones, acting as their launch base and giving them their orders."
+SECTIONDESC_DNDrone,"Maintenance: 15000. Extremely effective in combat, Combat Drones require a mothership to carry them between systems. These Drone Carriers operate as the micro-command for the drones, acting as their launch base and giving them their orders."
+SECTIONDESC_DEDisruptor,"Maintenance: 300. A reflector field generator diverts energy away from engines and uses that power to generate an electromagnetic field in front of a ship. This field attempts to reflect energy weapons before they reach the ship. The power taken from the engines causes a decrease in maneuvering speed."
+SECTIONDESC_CRDisruptor,"Maintenance: 4500. A reflector field generator diverts energy away from engines and uses that power to generate an electromagnetic field in front of a ship. This field attempts to reflect energy weapons before they reach the ship. The power taken from the engines causes a decrease in maneuvering speed."
+SECTIONDESC_DNDisruptor,"Maintenance: 22500. A reflector field generator diverts energy away from engines and uses that power to generate an electromagnetic field in front of a ship. This field attempts to reflect energy weapons before they reach the ship. The power taken from the engines causes a decrease in maneuvering speed."
+SECTIONDESC_CRCOL,Maintenance: 3000. This specialized section operates as the launch platform for various Complex Ordnance packages.
+SECTIONDESC_DNEW,"Maintenance: 20000. A heavy investment, this huge starship workhorse comes packed with a host of electronic warfare capabilities found in other ships, such as Deep Scans, Wild Weasels, and Jammers. What it lacks in firepower compared to its sister ships, it compensates with some very nasty surprises."
+SECTIONDESC_CREW,"Maintenance: 3000. A hybrid of a Point Defense mission coupled with advanced EWAR electronics. Provides deep scan capabilities, enhanced tactical scanners, jammers, and quantum chaff in a single design."
+SECTIONDESC_DNFlagship,"Maintenance: 30000. The Flagship of your fleets. Flagships are the most heavily armed and armored Command ships you can take into battle."
+SECTIONDESC_DNStationCommand,"Maintenance: 5000. A Command station functions as an immobile command and control ship. Due to improved administration, Imperial population output is +25%."
+SECTIONDESC_DNStationRepair,"Maintenance: 5000. A Ship Yard increases a system's ship production by 25%, increases repair capacity, and increases the amount of resources recovered post-battle"
+SECTIONDESC_DNStationScience,"Maintenance: 5000. Science stations provide a 5% bonus to an empire's research output. Science station bonsues are cumulative. Also offers a chance of detecting unusual types of threats before they arrive."
+SECTIONDESC_DNStationSensor,"Maintenance: 5000. A sensor station provides a powerful strategic sensor to the system that hosts it. With Tunneling Sensor technology, it has a chance of detecting a cloaked enemy fleet on the Galaxy Map."
+SECTIONDESC_DNStationTrade,"Maintenance: 5000. A Trade station adds one trade route which does not decrese system output, unlike planet based trade routes. A trade station boosts trade income by 15% for all trade in that system. The increased alien traffic provides a wealth of information to Xenotech scientists, helping to reduce the cost of researching Xenotechnologies."
+SECTIONDESC_DNStationHabitat,"Maintenance: 5000. A Morrigi station that provides an extra 100 million civilian and 100 million Imperial citizens a home in a system. As mentioned, this is the only station that allows multiple builds of the same type, at a single planet."
+SECTIONDESC_DEpolice,"Maintenance: 200. With a growing, non-military population, positive civilian morale is aided by having patrols of peace officers. Particularly in a multi-race population, keeping the peace is sometimes just as comforting, or at least helps keep tempers calm, as keeping a system safe from attack. Police Cutters minimize the impact of morale damaging events."
+SECTIONDESC_DNGuard,"Maintenance: 15000. The Flagship of your fleets. Take care of it – you only can only build and maintain one at any given time. If you lose it, you can build another, but you don't want to lose it. Flagships are the most heavily armed and armored command ships you can take into battle."
 SECTIONDESC_DNStationCommand_Aft,Command Station
 SECTIONDESC_DNStationCommand_Fore,Command Station
 SECTIONDESC_DNStationHabitat_Aft,Habitat Station
@@ -6097,35 +6104,35 @@ TECHDESC_DRN_Sats,Engineering upgrades to standard defense satellite tech allows
 TECHNAME_DRN_BtlRdrs,Battle Riders
 TECHDESC_DRN_BtlRdrs,"Advancements in huge starship engineering have allowed our engineers to create a design which can carry three specialized starships into combat. These 'riders' are larger than destroyers, but not as large as cruisers. However, since these ships have no need of FTL drives of their own, they are heavily weaponized and carry a great deal of firepower indeed!"
 
-SECTIONDESC_DEPursuit,A booster section designed to increase a ship's thrust and top speed significantly at the cost of heavier firepower.
-SECTIONDESC_DEColonyTrickster,This ship is designed to lay a Morrigi colony trap at any uninhabited world. It is consumed in the construction of the trap facility.
-SECTIONDESC_DEBeltTrickster,This ship is designed to lay a Morrigi asteroid belt gravity trap in any uninhabited system that contains an asteroid belt. It is consumed in the construction of the trap facility.
+SECTIONDESC_DEPursuit,Maintenance: 300. A booster section designed to increase a ship's thrust and top speed significantly at the cost of heavier firepower.
+SECTIONDESC_DEColonyTrickster,Maintenance: 300. This ship is designed to lay a Morrigi colony trap at any uninhabited world. It is consumed in the construction of the trap facility.
+SECTIONDESC_DEBeltTrickster,Maintenance: 300. This ship is designed to lay a Morrigi asteroid belt gravity trap in any uninhabited system that contains an asteroid belt. It is consumed in the construction of the trap facility.
 SECTIONDESC__AssaultShuttle_Advanced,"This more advanced version of the planetary assault shuttle is more durable, does more damage on its planetary attack runs and carries a space capable turret mount."
 SECTIONDESC__DroneHeavy,This more robust version of the standard attack drone is slower but carries more armor and firepower.
 SECTIONDESC__DroneBomber,This more robust version of the standard attack drone is slower but carries a single mini-torpedo mount to bombard targets at range.
 SECTIONDESC__DroneMineLayer,A specialized advanced drone which lays mines around enemy ship formations
-SECTIONDESC_CRAssaultShuttle,This mission section can carry multiple assault shuttles into combat and recover them.
-SECTIONDESC_CRImpactor,This mission section is designed to carry the powerful ballistic Rail Cannon into combat and is best employed at long range.
-SECTIONDESC_DNImpactor,This mission section is dedicated to the rail cannon weapon system and brings to bear a devastating battery of long range heavy ballistic fire from multiple cannon emplacements.
-SECTIONDESC_CRBlazer,"This section is dedicated completely to heavy combat beams. While it is designed to deliver a devastating anti-capital ship attack, the intense power demands means a reduction in other turret based weapon systems."
-SECTIONDESC_DNBlazer,"This section is dedicated completely to heavy combat beams. While it is designed to deliver a devastating anti-capital ship attack, the intense power demands means a reduction in heavy turret based weapon systems."
-SECTIONDESC_DEStrafe,"Advancements in construction techniques have allowed engineers to support standard weapons in a direct fire mount. Without the bulky turret systems, a command section can now mount more light weapons but only in forward directed mounts which lends itself to high speed strafing attacks by captains."
-SECTIONDESC_CRStrafe,"Advancements in construction techniques have allowed engineers to support standard weapons in a direct fire mount. Without the bulky turret systems, a command section can now mount more medium weapons but only in forward directed mounts which lends itself to high speed strafing attacks by captains."
-SECTIONDESC_CRProtectorate,"This advanced shield projector section can surround nearby smaller starships with their own complete shield. Warning: Should any shielded ship get too far away from the protectorate unit, its shield will drop."
-SECTIONDESC_DNProtectorate,"This advanced shield projector section can surround nearby smaller starships with their own complete Shield. Warning: Should any shielded ship get too far away from the protectorate unit, its shield will drop."
+SECTIONDESC_CRAssaultShuttle,Maintenance: 3000. This mission section can carry multiple assault shuttles into combat and recover them.
+SECTIONDESC_CRImpactor,Maintenance: 3000. This mission section is designed to carry the powerful ballistic Rail Cannon into combat and is best employed at long range.
+SECTIONDESC_DNImpactor,Maintenance: 15000. This mission section is dedicated to the rail cannon weapon system and brings to bear a devastating battery of long range heavy ballistic fire from multiple cannon emplacements.
+SECTIONDESC_CRBlazer,"Maintenance: 3000. This section is dedicated completely to heavy combat beams. While it is designed to deliver a devastating anti-capital ship attack, the intense power demands means a reduction in other turret based weapon systems."
+SECTIONDESC_DNBlazer,"Maintenance: 15000. This section is dedicated completely to heavy combat beams. While it is designed to deliver a devastating anti-capital ship attack, the intense power demands means a reduction in heavy turret based weapon systems."
+SECTIONDESC_DEStrafe,"Maintenance: 350. Advancements in construction techniques have allowed engineers to support standard weapons in a direct fire mount. Without the bulky turret systems, a command section can now mount more light weapons but only in forward directed mounts which lends itself to high speed strafing attacks by captains."
+SECTIONDESC_CRStrafe,"Maintenance: 3500. Advancements in construction techniques have allowed engineers to support standard weapons in a direct fire mount. Without the bulky turret systems, a command section can now mount more medium weapons but only in forward directed mounts which lends itself to high speed strafing attacks by captains."
+SECTIONDESC_CRProtectorate,"Maintenance: 3000. This advanced shield projector section can surround nearby smaller starships with their own complete shield. Warning: Should any shielded ship get too far away from the protectorate unit, its shield will drop."
+SECTIONDESC_DNProtectorate,"Maintenance: 15000. This advanced shield projector section can surround nearby smaller starships with their own complete Shield. Warning: Should any shielded ship get too far away from the protectorate unit, its shield will drop."
 SECTIONDESC__AsteroidMonitor,"The Neo-Monitor is smaller and less heavily armoured than the ancient Morrigi Asteroid bases they were adapted from, but it does allow for the placement of modern weapons."
-SECTIONDESC_CRDeepscanPlatform,This satellite will scan for cloaked ships at relatively close ranges in tactical combat. This sat possesses NO strategic map scan ability.
-SECTIONDESC_CRDronePlatform,This medium satellite is designed to support combat drones in the planetary defense role.
-SECTIONDESC_DNDronePlatform,This large satellite is designed to support a squadron of combat drones in the planetary defense role.
+SECTIONDESC_CRDeepscanPlatform,Maintenance: 750. This satellite will scan for cloaked ships at relatively close ranges in tactical combat. This sat possesses NO strategic map scan ability.
+SECTIONDESC_CRDronePlatform,Maintenance: 750. This medium satellite is designed to support combat drones in the planetary defense role.
+SECTIONDESC_DNDronePlatform,Maintenance: 1500. This large satellite is designed to support a squadron of combat drones in the planetary defense role.
 SECTIONDESC__HunterShip_Fusion,This is the fusion era version of the Tark Hunter/Killer Rider. It is designed to be carried by a huge carrier starship.
 SECTIONDESC__HunterShip_Antimatter,"This is the antimatter era version of the Tark Hunter/Killer Rider. It is faster, better armed and armored than the fusion era version. It is designed to be carried by a huge carrier."
-SECTIONDESC_DNCarrier,This huge starship section carries the Tarkan Hunter Ship. It is designed to carry 3 Hunter/Killer Riders between the stars and into combat.
-SECTIONDESC_DNSupport,"This advanced huge starship section is designed to support an entire fleet with its extensive repair, salvage, refinery, and refueling systems."
-SECTIONDESC_DNDevourer,With this ship the Zuul reveal the true depths of their consumptive nature. The Devourer can scavenge wreckage after any battle and use those parts to build Zuul ships in deep space.
-SECTIONDESC_DNCOL,This huge starship section packs multiple COL tubes and is able to deliver a variety of complex ordnance into battle simultaneously.
-SECTIONDESC_CRTerrorize,"This Zuul ship is designed to instil terror into the hearts of the enemy through non-stop transmitted psychological attacks. While it functions in an enemy system, that world will suffer serious drops in morale."
-SECTIONDESC_CRPropaganda,"This cultural broadcast vessel is meant to beam vast amounts of carefully selected news and entertainment at target worlds. In its systems, a Propaganda vessel will raise morale. While in and enemy system it will lower the worlds morale. Propaganda vessels stationed in deep space near an enemy empire will slowly raise their opinion of you."
-SECTIONDESC_DNSubjugator,This Zuul huge starship section can carry 4 slaver discs at a time and can carry 50 million slaves in cold storage.
+SECTIONDESC_DNCarrier,Maintenance: 15000. This huge starship section carries the Tarkan Hunter Ship. It is designed to carry 3 Hunter/Killer Riders between the stars and into combat.
+SECTIONDESC_DNSupport,"Maintenance: 15000. This advanced huge starship section is designed to support an entire fleet with its extensive repair, salvage, refinery, and refueling systems."
+SECTIONDESC_DNDevourer,Maintenance: 15000. With this ship the Zuul reveal the true depths of their consumptive nature. The Devourer can scavenge wreckage after any battle and use those parts to build Zuul ships in deep space.
+SECTIONDESC_DNCOL,Maintenance: 15000. This huge starship section packs multiple COL tubes and is able to deliver a variety of complex ordnance into battle simultaneously.
+SECTIONDESC_CRTerrorize,"Maintenance: 3000. This Zuul ship is designed to instil terror into the hearts of the enemy through non-stop transmitted psychological attacks. While it functions in an enemy system, that world will suffer serious drops in morale."
+SECTIONDESC_CRPropaganda,"Maintenance: 3000. This cultural broadcast vessel is meant to beam vast amounts of carefully selected news and entertainment at target worlds. In its systems, a Propaganda vessel will raise morale. While in and enemy system it will lower the worlds morale. Propaganda vessels stationed in deep space near an enemy empire will slowly raise their opinion of you."
+SECTIONDESC_DNSubjugator,Maintenance: 15000. This Zuul huge starship section can carry 4 slaver discs at a time and can carry 50 million slaves in cold storage.
 
 SCENARIO_LANDGRAB_S_TITLE,Land Grab (Small)
 SCENARIO_LANDGRAB_M_TITLE,Land Grab (Medium)

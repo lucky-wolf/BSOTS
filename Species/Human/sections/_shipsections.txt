@@ -171,3 +171,5 @@
 170	_DroneMineLayer.shipsection
 171	_NodeMissile.shipsection
 172	_Spy.shipsection
+173	DEColonySuspended.shipsection
+174	DEFreighterQ.shipsection

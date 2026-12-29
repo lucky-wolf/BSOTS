@@ -12,8 +12,8 @@ RANDENC_TURNS_TO_EXCLUDE               1	// Turns after getting a random encount
 RANDENC_SINGLEPLAYER_ODDS              2	// Of 100.  For singleplayer games.  Overrides odds for multiplayer.
 
 SYSTEMKILLER_ODDS		1.0		// (0-100) Percentage chance per turn to init system killer.
-SYSTEMKILLER_MINTURN	150		// First turn to start rolling for system killer to show up.
-SYSTEMKILLER_MINSYS		50		// Minimum number of systems in a map for system killer to show up.
+SYSTEMKILLER_MINTURN	200		// First turn to start rolling for system killer to show up.
+SYSTEMKILLER_MINSYS		100		// Minimum number of systems in a map for system killer to show up.
 
 PUPPETMASTER_ODDS		1.0
 PUPPETMASTER_MINTURN	150

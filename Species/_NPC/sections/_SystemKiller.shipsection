@@ -3,11 +3,11 @@ shipsection
 	model "Species/_NPC/art/sections/SystemKiller.X"
 	section_type mission
 	section_class Dreadnought
-	health 140000
+	health 100000
 	mass 500000000
 	cost 1000000
 	cpoints 50000
-	engine_sound Sounds/SFX/planetkiller.wav
+	engine_sound Sounds/Ships/Shared/planetkiller.wav
 	engine_sound_minrange 185
 	autonomous true	// actually means this is a ship with only a mission section
 	node_cannon_fling 0

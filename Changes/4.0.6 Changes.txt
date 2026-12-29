@@ -1,0 +1,4 @@
+4.0.6:
+	Improved icons for Photonic Torps I, II and III
+	Changed all DN sections except "Dominator" to use Standard Large mounts instead of Projectors due to bug where other "huge" class weapons were not available
+	Fixed planet range of bal_auto_heavy weapons

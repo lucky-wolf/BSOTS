@@ -14,7 +14,7 @@ weapon
 	requires					WEP_MWMsl
 	requires					WEP_FMsl
 	requires					WEP_DualHvyMsl
-	cost						8000		// 2x
+	cost						24000		// 3x
 
 	solution_tolerance			180
 	burst_volleys				1

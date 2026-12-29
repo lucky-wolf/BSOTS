@@ -12,7 +12,7 @@ weapon
 	munitionsize				medium
 
 	requires					WEP_HvyACan
-	cost						7000
+	cost						25000
 
 	solution_tolerance			2
 	burst_volleys				3

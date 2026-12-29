@@ -63,7 +63,7 @@ shipsection
 
 		mount
 		{
-			node gunnode03
+			node MediumGunNode01
 			min_azimuth	-10
 			max_azimuth	10
 			min_inclination	-10

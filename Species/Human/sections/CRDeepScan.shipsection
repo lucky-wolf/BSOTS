@@ -11,7 +11,7 @@ shipsection
 	health					2400
 	mass					3000
 	cost					24000
-	maintenance_cost		3000
+	maintenance_cost		4000
 	cpoints					1584
 	crew					15
 

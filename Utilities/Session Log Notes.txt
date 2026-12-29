@@ -28,8 +28,3 @@ Session.log errors & warnings you can safely ignore:
 		Warning: [Models/Planets/Human_Surface_Poor.dds] Texture load failed.
 		Warning: [Models/Planets/Human_PoorPop_Low.dds] Texture load failed.
 		Warning: [Models/Planets/Human_Atmosphere_Poor.dds] Texture load failed.
-
-	4. These warnings are due to renaming all of the weapon files, and are harmless:
-		Warning: Weapon not found: "Weapons/trp_plasma.weapon" - Was it added to the index file?
-		Warning: Weapon not found: "Weapons/las_pd.weapon" - Was it added to the index file?
-

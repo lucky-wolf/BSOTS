@@ -9,8 +9,8 @@ shipsection
 
 	health					3392
 	mass					2500
-	cost					45000
-	maintenance_cost		3000
+	cost					17500
+	maintenance_cost		1000
 	cpoints					1440
 	rebelai_scanrange				9
 	rebelai_tacticalsensorrange		6700

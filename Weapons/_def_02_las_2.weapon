@@ -44,7 +44,7 @@ weapon
 	beam
 	{
 		effect							effects/XRayBeamer_Bullet.effect
-		impact_effect					effects/PXRayBeamer_impact.effect
+		impact_effect					effects/XRayBeamer_Impact.effect
 		impact_sound					Sounds/Weapons/phaser_impact.wav
 		impact_sound_minrange			100
 

@@ -8,7 +8,7 @@ shipsection
 	health 6400		// stock has CR and DE reversed, 5K should have been stock
 	mass 13000
 	cost 100000
-	maintenance_cost		3000
+	maintenance_cost		2000
 	cpoints 12000
 	crew 6
 

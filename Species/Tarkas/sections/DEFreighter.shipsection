@@ -13,7 +13,7 @@ shipsection
 	health 9600
 	mass 15500
 	cost 50000
-	maintenance_cost		300
+	maintenance_cost		200
 	cpoints 12000
 
 	freighter 1

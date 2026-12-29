@@ -72,14 +72,6 @@
   Human                                CRCommand     1       98   50   22   22
   Human                                CRCommand     2       40   50   22   22
 
-  Human                                 CRArmour     0       67   49   32   32
-  Human                                 CRArmour     1       27   46   32   32
-  Human                                 CRArmour     2      105   45   32   32
-  Human                                 CRArmour     3       20   80   32   32
-  Human                                 CRArmour     4      111   80   32   32
-  Human                                 CRArmour     5       66    0   32   32
-  Human                                 CRArmour     6       15    0   32   32
-
   Human                                CRBarrage     0       59    8   42   42
   Human                                CRBarrage     1       64   52   32   32
   Human                                CRBarrage     2       36   54   22   22
@@ -186,6 +178,11 @@
   Hiver                                 DEColony     2       70   38   32   32
   Hiver                                 DEColony     3       70   12   32   32
 
+  Hiver                        DEColonySuspended     0       69   18   22   22
+  Hiver                        DEColonySuspended     1       69   50   22   22
+  Hiver                        DEColonySuspended     2       70   38   32   32
+  Hiver                        DEColonySuspended     3       70   12   32   32
+
   Hiver                                DEFission     0       69   12   22   22
   Hiver                                DEFission     1       69   39   22   22
   Hiver                                DEFission     2       65   69   32   32
@@ -237,8 +234,7 @@
 
    Liir                                 DEColony     0       69   14   22   22
 
-   Liir                           DEStutterDrive     0       19    8   32   32
-   Liir                           DEStutterDrive     1      106    8   32   32
+   Liir                        DEColonySuspended     0       69   14   22   22
 
  Tarkas                                    DEAIC     0       69   60   22   22
  Tarkas                                    DEAIC     1       29   32   32   32
@@ -247,8 +243,6 @@
  Tarkas                                DECommand     1       29   32   32   32
 
  Tarkas                               DEDeepScan     0       69   60   22   22
-
- Tarkas                            DEFireControl     0       69   60   22   22
 
  Tarkas                             DEHammerHead     0       89   82   22   22
  Tarkas                             DEHammerHead     1       49   81   22   22
@@ -368,9 +362,6 @@
   Human                                 DNArmour     5      104   36   22   22
   Human                                 DNArmour     6       34   36   22   22
 
-  Human                          CRBiomColonizer     0       29   42   22   22
-  Human                          CRBiomColonizer     1      109   42   22   22
-
  Tarkas                                  DEScout     0       69   66   22   22
  Tarkas                                  DEScout     1       44   50   22   22
  Tarkas                                  DEScout     2       94   50   22   22
@@ -391,11 +382,6 @@
 
   Human                                 DEJammer     0       69   51   22   22
   Human                                 DEJammer     1       73   32   32   32
-
-  Human                                 DEShield     0       69   22   22   22
-  Human                                 DEShield     1       64   52   32   32
-  Human                                 DEShield     2       71    9   32   32
-  Human                                 DEShield     3       69   37   32   32
 
   Human                             DEWildWeasel     0       69   25   22   22
   Human                             DEWildWeasel     1       73   29   32   32
@@ -421,10 +407,6 @@
   Human                                     CREW     6       49   54   22   22
   Human                                     CREW     7       10   87   22   22
 
-  Human                                CRSheilds     0       63   39   32   32
-  Human                                CRSheilds     1       63    0   32   32
-  Human                                CRSheilds     2       64   80   32   32
-
   Human                            CRSquadronCNC     0       94   18   22   22
   Human                            CRSquadronCNC     1       45   18   22   22
 
@@ -444,10 +426,6 @@
   Human                                CRAssault     1       59   70   42   42
 
   Human                              CRDeflector     0       69   59   22   22
-
-  Human                            CRFireControl     0       49   86   22   22
-  Human                            CRFireControl     1       89   86   22   22
-  Human                            CRFireControl     2       69   59   22   22
 
   Human                            DNSquadronCNC     0       59   41   42   42
   Human                            DNSquadronCNC     1       10   76   32   32
@@ -536,9 +514,6 @@
  Tarkas                               DEAbsorber     1       89   76   22   22
  Tarkas                               DEAbsorber     2       64   41   32   32
 
- Tarkas                             DEAbsorberx2     0       61   44   32   32
- Tarkas                             DEAbsorberx2     1       60    3   32   32
-
  Tarkas                              DEDeflector     0       39   50   22   22
  Tarkas                              DEDeflector     1       99   50   22   22
  Tarkas                              DEDeflector     2       69   50   22   22
@@ -559,8 +534,6 @@
 
  Tarkas                                 DEBiowar     0       59   35   42   42
 
- Tarkas                                 DEShield     0       64   41   32   32
-
  Tarkas                                DETorpedo     0       59   37   42   42
 
  Tarkas                                CRBarrage     0      104    5   42   42	// heavy (2)
@@ -574,8 +547,6 @@
  Tarkas                                CRTorpedo     2       64   85   32   32	// medium (2)
  Tarkas                                CRTorpedo     3       38   54   22   22	// light (2)
  Tarkas                                CRTorpedo     4      100   54   22   22	// light (2)
-
- Tarkas                          CRBiomColonizer     0       69   40   22   22
 
  Tarkas                                 CRBiowar     0       59   60   42   42
  Tarkas                                 CRBiowar     1       53   29   22   22
@@ -617,16 +588,6 @@
  Tarkas                              CRArmadaCNC     0       49   27   22   22
  Tarkas                              CRArmadaCNC     1       89   26   22   22
 
- Tarkas                    MediumDefencePlatform     0        2    0   32   32
- Tarkas                    MediumDefencePlatform     1      129    0   32   32
- Tarkas                    MediumDefencePlatform     2      129   82   32   32
- Tarkas                    MediumDefencePlatform     3        2   82   32   32
- Tarkas                    MediumDefencePlatform     4       33   63   32   32
- Tarkas                    MediumDefencePlatform     5       98   61   32   32
- Tarkas                    MediumDefencePlatform     6       97   14   32   32
- Tarkas                    MediumDefencePlatform     7       33   14   32   32
- Tarkas                    MediumDefencePlatform     8       65   37   32   32
-
  Tarkas                               CRAbsorber     0       64   74   32   32
  Tarkas                               CRAbsorber     1       69   45   22   22
 
@@ -641,9 +602,6 @@
  Tarkas                               CRDeepScan     1       64   36   32   32
 
  Tarkas                              CRDeflector     0       64   36   32   32
-
- Tarkas                            CRFireControl     0       34   61   32   32
- Tarkas                            CRFireControl     1       94   62   32   32
 
  Tarkas                             CRHammerHead     0       69   33   22   22
  Tarkas                             CRHammerHead     1       34   61   32   32
@@ -690,19 +648,8 @@
   Hiver                           DEPointDefence     7       46   57   32   32
   Hiver                           DEPointDefence     8       92   55   32   32
 
-  Hiver                                 DEShield     0       95   23   32   32
-  Hiver                                 DEShield     1       32   25   32   32
-  Hiver                                 DEShield     2       66   42   32   32
-  Hiver                                 DEShield     3       66   11   32   32
-
   Hiver                            DESpinalMount     0       59   30   42   42
   Hiver                            DESpinalMount     1       62   29   32   32
-
-  Hiver                             DESquadronCC     0       63   28   32   32
-
-  Hiver                          DEStrikeForceCC     0       63   28   32   32
-
-  Hiver                               DEArmadaCC     0       63   28   32   32
 
   Hiver                                DETorpedo     0       59   31   42   42
   Hiver                                DETorpedo     1       60   27   32   32
@@ -730,11 +677,6 @@
   Hiver                        DELongRangeFusion     1       65   53   32   32
   Hiver                        DELongRangeFusion     2       68    0   32   32
 
-  Hiver                                 CRArmour     0       64   10   32   32
-  Hiver                                 CRArmour     1       14   17   32   32
-  Hiver                                 CRArmour     2      110   17   32   32
-  Hiver                                 CRArmour     3       65   69   32   32
-
   Hiver                                CRBarrage     0       59   14   42   42
   Hiver                                CRBarrage     1       59   63   42   42
   Hiver                                CRBarrage     2       29   38   22   22
@@ -749,10 +691,6 @@
   Hiver                                 CRBiowar     0       59   35   42   42
   Hiver                                 CRBiowar     1       29   45   22   22
   Hiver                                 CRBiowar     2      109   45   22   22
-
-  Hiver                                CRExRange     0       62   14   32   32
-  Hiver                                CRExRange     1       16   13   32   32
-  Hiver                                CRExRange     2      107   14   32   32
 
   Hiver                              CRMineLayer     0       29   44   22   22
   Hiver                              CRMineLayer     1      109   45   22   22
@@ -798,16 +736,6 @@
   Hiver                              CRArmadaCNC     1       49   58   22   22
   Hiver                              CRArmadaCNC     2       89   58   22   22
 
-  Hiver                    MediumDefencePlatform     0        2    0   32   32
-  Hiver                    MediumDefencePlatform     1      129    0   32   32
-  Hiver                    MediumDefencePlatform     2      129   82   32   32
-  Hiver                    MediumDefencePlatform     3        2   82   32   32
-  Hiver                    MediumDefencePlatform     4       33   63   32   32
-  Hiver                    MediumDefencePlatform     5       98   61   32   32
-  Hiver                    MediumDefencePlatform     6       97   14   32   32
-  Hiver                    MediumDefencePlatform     7       33   14   32   32
-  Hiver                    MediumDefencePlatform     8       65   37   32   32
-
   Hiver                               CRAbsorber     0       64   38   32   32
   Hiver                               CRAbsorber     1       64   77   32   32
 
@@ -833,17 +761,9 @@
 
   Hiver                              CRDeflector     0       64   77   32   32
 
-  Hiver                            CRFireControl     0       64   77   32   32
-
   Hiver                             CRHammerhead     0       64   35   32   32
   Hiver                             CRHammerhead     1       33   68   32   32
   Hiver                             CRHammerhead     2       95   67   32   32
-
-  Hiver                                 CRShield     0       64   77   32   32
-  Hiver                                 CRShield     1       69   50   22   22
-
-  Hiver                         CRDeepScanShield     0       64   77   32   32
-  Hiver                         CRDeepScanShield     1       69   50   22   22
 
   Hiver                             CRAntimatter     0       59    0   42   42
   Hiver                             CRAntimatter     1       69   79   22   22
@@ -881,16 +801,6 @@
   Human                                 CRBiowar     0       59   37   42   42
   Human                                 CRBiowar     1       29   42   22   22
   Human                                 CRBiowar     2      109   42   22   22
-
-  Human                    MediumDefencePlatform     0        2    0   32   32
-  Human                    MediumDefencePlatform     1      129    0   32   32
-  Human                    MediumDefencePlatform     2      129   82   32   32
-  Human                    MediumDefencePlatform     3        2   82   32   32
-  Human                    MediumDefencePlatform     4       33   63   32   32
-  Human                    MediumDefencePlatform     5       98   61   32   32
-  Human                    MediumDefencePlatform     6       97   14   32   32
-  Human                    MediumDefencePlatform     7       33   14   32   32
-  Human                    MediumDefencePlatform     8       65   37   32   32
 
   Human                       CRAntimatterR-Node     0       59    5   42   42
   Human                       CRAntimatterR-Node     1       36   47   22   22
@@ -1032,10 +942,6 @@
 
   Human                               CRCloaking     0       64   45   32   32
 
-  Human                                 CRShield     0       64   77   32   32
-
-  Human                         CRDeepScanShield     0       64   77   32   32
-
   Hiver                               CRCloaking     0       64   77   32   32
 
   Hiver                               DECloaking     0       64   46   32   32
@@ -1044,20 +950,6 @@
   Hiver                               DECloaking     3       66   33   32   32
   Hiver                               DECloaking     4       42   37   32   32
   Hiver                               DECloaking     5       95   36   32   32
-
-  Hiver                     HeavyDefencePlatform     0       62    6   32   32
-  Hiver                     HeavyDefencePlatform     1       95   40   32   32
-  Hiver                     HeavyDefencePlatform     2       31   40   32   32
-  Hiver                     HeavyDefencePlatform     3       63   73   32   32
-  Hiver                     HeavyDefencePlatform     4       29    0   32   32
-  Hiver                     HeavyDefencePlatform     5        0   59   32   32
-  Hiver                     HeavyDefencePlatform     6       97   82   32   32
-  Hiver                     HeavyDefencePlatform     7      129   23   32   32
-  Hiver                     HeavyDefencePlatform     8       95    0   32   32
-  Hiver                     HeavyDefencePlatform     9        0   25   32   32
-  Hiver                     HeavyDefencePlatform    10       30   82   32   32
-  Hiver                     HeavyDefencePlatform    11      129   56   32   32
-  Hiver                     HeavyDefencePlatform    12       63   40   32   32
 
   Hiver                           DNBattleBridge     0       59   25   42   42
   Hiver                           DNBattleBridge     1       20    5   32   32
@@ -1079,28 +971,6 @@
  Tarkas                               CRCloaking     1       89   69   22   22
  Tarkas                               CRCloaking     2       49   69   22   22
 
- Tarkas                                 CRShield     0       64   48   32   32
- Tarkas                                 CRShield     1       99   56   22   22
- Tarkas                                 CRShield     2       39   56   22   22
-
- Tarkas                         CRDeepScanShield     0       64   48   32   32
- Tarkas                         CRDeepScanShield     1       99   56   22   22
- Tarkas                         CRDeepScanShield     2       39   56   22   22
-
-  Human                     HeavyDefencePlatform     0       63    6   32   32
-  Human                     HeavyDefencePlatform     1       98   40   32   32
-  Human                     HeavyDefencePlatform     2       30   38   32   32
-  Human                     HeavyDefencePlatform     3       64   73   32   32
-  Human                     HeavyDefencePlatform     4       96    0   32   32
-  Human                     HeavyDefencePlatform     5        0   63   32   32
-  Human                     HeavyDefencePlatform     6       30   82   32   32
-  Human                     HeavyDefencePlatform     7      129   59   32   32
-  Human                     HeavyDefencePlatform     8       30    0   32   32
-  Human                     HeavyDefencePlatform     9        0   27   32   32
-  Human                     HeavyDefencePlatform    10       98   82   32   32
-  Human                     HeavyDefencePlatform    11      129   24   32   32
-  Human                     HeavyDefencePlatform    12       64   40   32   32
-
    Liir                                  DEScout     0       99   51   22   22
    Liir                                  DEScout     1       39   51   22   22
    Liir                                  DEScout     2       64   25   32   32
@@ -1121,20 +991,6 @@
   Hiver                                    DNAIC     6       14   72   22   22
   Hiver                                    DNAIC     7       89    2   22   22
   Hiver                                    DNAIC     8      124   72   22   22
-
- Tarkas                     HeavyDefencePlatform     0       64    7   32   32
- Tarkas                     HeavyDefencePlatform     1       97   38   32   32
- Tarkas                     HeavyDefencePlatform     2       32   39   32   32
- Tarkas                     HeavyDefencePlatform     3       65   71   32   32
- Tarkas                     HeavyDefencePlatform     4       30    0   32   32
- Tarkas                     HeavyDefencePlatform     5        0   23   32   32
- Tarkas                     HeavyDefencePlatform     6       97   82   32   32
- Tarkas                     HeavyDefencePlatform     7      129   23   32   32
- Tarkas                     HeavyDefencePlatform     8       97    0   32   32
- Tarkas                     HeavyDefencePlatform     9        0   56   32   32
- Tarkas                     HeavyDefencePlatform    10       32   82   32   32
- Tarkas                     HeavyDefencePlatform    11      129   56   32   32
- Tarkas                     HeavyDefencePlatform    12       65   40   32   32
 
   Hiver                                 DNArmour     0       36   32   42   42
   Hiver                                 DNArmour     1       82   32   42   42
@@ -1274,9 +1130,6 @@
 
    Liir                               DECloaking     0       64   40   32   32
 
-   Liir                                 DEShield     0       69    7   22   22
-   Liir                                 DEShield     1       64   32   32   32
-
    Liir                            DESquadronCNC     0       89   38   22   22
    Liir                            DESquadronCNC     1       49   38   22   22
 
@@ -1295,8 +1148,6 @@
 
    Liir                        DEAntimatterImpSW     0       69   43   22   22
    Liir                        DEAntimatterImpSW     1       64    5   32   32
-
-   Liir                      DEFusionFlickerWarp     0       63   15   32   32
 
    Liir                   DEFusionImpStutterWarp     0       64    5   32   32
 
@@ -1678,9 +1529,6 @@
    Liir                                CRTorpedo     7       16   10   42   42
    Liir                                CRTorpedo     8      102   10   42   42
 
-   Liir                          CRBiomColonizer     0       44   30   22   22
-   Liir                          CRBiomColonizer     1       94   30   22   22
-
    Liir                                 CRBiowar     0       59   37   42   42
    Liir                                 CRBiowar     1       34   53   22   22
    Liir                                 CRBiowar     2      104   53   22   22
@@ -1778,18 +1626,9 @@
    Liir                              CRDeflector     0       69   57   22   22
    Liir                              CRDeflector     1       69   85   22   22
 
-   Liir                            CRFireControl     0       69   57   22   22
-   Liir                            CRFireControl     1       69   85   22   22
-
    Liir                             CRHammerHead     0       38   46   32   32
    Liir                             CRHammerHead     1       91   46   32   32
    Liir                             CRHammerHead     2       69   20   22   22
-
-   Liir                                 CRShield     0       69   57   22   22
-   Liir                                 CRShield     1       69   85   22   22
-
-   Liir                         CRDeepScanShield     0       69   57   22   22
-   Liir                         CRDeepScanShield     1       69   85   22   22
 
    Liir                  CRAntimatterFlickerWarp     0       59    5   42   42
    Liir                  CRAntimatterFlickerWarp     1       24   10   32   32
@@ -1953,8 +1792,6 @@
    Zuul                         DEAssaultShuttle     0       59   36   42   42
    Zuul                         DEAssaultShuttle     1      100    8   22   22
 
-   Zuul                                 DEBiowar     0       59   30   42   42
-
    Zuul                               DECloaking     0       64   38   32   32
 
    Zuul                              DEDeflector     0       69   30   22   22
@@ -1974,9 +1811,6 @@
    Zuul                           DEPointDefence     0       69   29   22   22
    Zuul                           DEPointDefence     1       36   60   22   22
    Zuul                           DEPointDefence     2       91   49   22   22
-
-   Zuul                                 DEShield     0       64   54   32   32
-   Zuul                                 DEShield     1       95   18   32   32
 
    Zuul                            DESpinalMount     0       59   34   42   42
 
@@ -2072,10 +1906,6 @@
 
    Zuul                         CRBiomeColonizer     0       86   12   22   22
    Zuul                         CRBiomeColonizer     1       52   12   22   22
-
-   Zuul                                 CRBiowar     0       59   37   42   42
-   Zuul                                 CRBiowar     1       49   13   22   22
-   Zuul                                 CRBiowar     2       89   13   22   22
 
    Zuul                          CRExtendedRange     0       59   38   42   42
    Zuul                          CRExtendedRange     1       59   12   22   22
@@ -2203,21 +2033,9 @@
    Zuul                              CRDeflector     1       64   64   32   32
    Zuul                              CRDeflector     2       34    1   32   32
 
-   Zuul                            CRFireControl     0       37   82   32   32
-   Zuul                            CRFireControl     1       91   82   32   32
-   Zuul                            CRFireControl     2       64   72   32   32
-
    Zuul                             CRHammerHead     0       42   69   32   32
    Zuul                             CRHammerHead     1       84   75   32   32
    Zuul                             CRHammerHead     2      101   82   32   32
-
-   Zuul                                 CRShield     0       64   21   32   32
-   Zuul                                 CRShield     1      100   42   32   32
-   Zuul                                 CRShield     2       30   55   32   32
-
-   Zuul                         CRDeepScanShield     0       64   21   32   32
-   Zuul                         CRDeepScanShield     1      100   42   32   32
-   Zuul                         CRDeepScanShield     2       30   55   32   32
 
    Zuul                             CRAntimatter     0       64    0   32   32
    Zuul                             CRAntimatter     1       34   74   32   32
@@ -2489,6 +2307,14 @@
   Human                              DEFreighter     2       64    0   32   32
   Human                              DEFreighter     3       64   58   32   32
 
+  Human                             DEFreighterQ     0       69   59   22   22
+  Human                             DEFreighterQ     1       69   33   22   22
+  Human                             DEFreighterQ     2       64   82   32   32
+  Human                             DEFreighterQ     3       64    0   32   32
+  Human                             DEFreighterQ     4       99    6   32   32
+  Human                             DEFreighterQ     5       34   28   22   22
+  Human                             DEFreighterQ     6      105   46   22   22
+
    Zuul                        CRTorpedoPlatform     0      103   37   42   42
    Zuul                        CRTorpedoPlatform     1       15   39   42   42
    Zuul                        CRTorpedoPlatform     2      103   12   22   22
@@ -2540,8 +2366,6 @@
    Zuul                              DNProjector    14       33   21   22   22
    Zuul                              DNProjector    15       45    0   22   22
 
-   Zuul                            DESlaveRaider     0       69   47   22   22
-
   Human                        CRTorpedoPlatform     0       59   15   42   42
   Human                        CRTorpedoPlatform     1       59   58   42   42
   Human                        CRTorpedoPlatform     2      103   13   22   22
@@ -2579,6 +2403,14 @@
   Hiver                              DEFreighter     1       54   37   22   22
   Hiver                              DEFreighter     2       64    1   32   32
   Hiver                              DEFreighter     3       64   82   32   32
+
+  Hiver                             DEFreighterQ     0       82   35   22   22
+  Hiver                             DEFreighterQ     1       56   35   22   22
+  Hiver                             DEFreighterQ     2       64    1   32   32
+  Hiver                             DEFreighterQ     3       64   82   32   32
+  Hiver                             DEFreighterQ     4       99   80   32   32
+  Hiver                             DEFreighterQ     5      113   49   22   22
+  Hiver                             DEFreighterQ     6       25   49   22   22
 
   Hiver                                    DEWar     0       37   50   32   32	// lr
   Hiver                                    DEWar     1       37   11   32   32	// lf
@@ -2622,6 +2454,14 @@
  Tarkas                              DEFreighter     2       64   58   32   32
  Tarkas                              DEFreighter     3       64   24   32   32
 
+ Tarkas                             DEFreighterQ     0       69   92   22   22
+ Tarkas                             DEFreighterQ     1       69    0   22   22
+ Tarkas                             DEFreighterQ     2       83   23   32   32
+ Tarkas                             DEFreighterQ     3       46   23   32   32
+ Tarkas                             DEFreighterQ     4       83   57   32   32
+ Tarkas                             DEFreighterQ     5      118   62   22   22
+ Tarkas                             DEFreighterQ     6       51   62   22   22
+
  Tarkas                                    DEWar     0       69   14   22   22
  Tarkas                                    DEWar     1       64   45   32   32
 
@@ -2648,6 +2488,16 @@
    Liir                              DEFreighter     1       39   72   22   22
    Liir                              DEFreighter     2       64   18   32   32
    Liir                              DEFreighter     3       64   63   32   32
+
+   Liir                             DEFreighterQ     0      139   92   22   22
+   Liir                             DEFreighterQ     1        0   92   22   22
+   Liir                             DEFreighterQ     2       64   33   32   32
+   Liir                             DEFreighterQ     3       64    0   32   32
+   Liir                             DEFreighterQ     4       83   66   32   32
+   Liir                             DEFreighterQ     5      134   38   22   22
+   Liir                             DEFreighterQ     6        5   38   22   22
+   Liir                             DEFreighterQ     7      134    5   22   22
+   Liir                             DEFreighterQ     8        5    5   22   22
 
    Liir                                    DEWar     0       69   24   22   22
    Liir                                    DEWar     1       31   46   32   32
@@ -2784,8 +2634,6 @@ Morrigi                                 DEBattle     3       64   42   32   32
 Morrigi                                 DERepair     0       46   10   32   32
 Morrigi                                 DERepair     1       82   10   32   32
 
-Morrigi                        DEStandardCommand     0       69   43   22   22
-
 Morrigi                         DEFission_Cutter     0       69   12   22   22
 Morrigi                         DEFission_Cutter     1       69   38   22   22
 
@@ -2856,6 +2704,9 @@ Morrigi                              DEDeflector     1       44    5   22   22
 Morrigi                                 DEColony     0       54   23   22   22
 Morrigi                                 DEColony     1       84   22   22   22
 
+Morrigi                        DEColonySuspended     0       54   23   22   22
+Morrigi                        DEColonySuspended     1       84   22   22   22
+
 Morrigi                                 DEJammer     0       47    7   22   22
 Morrigi                                 DEJammer     1       90    7   22   22
 
@@ -2872,11 +2723,6 @@ Morrigi                           DEPointDefence     2       92   25   22   22
 Morrigi                           DEPointDefence     3       45   49   22   22
 Morrigi                           DEPointDefence     4       92   49   22   22
 Morrigi                           DEPointDefence     5       93   49   22   22
-
-Morrigi                                 DEShield     0       99    5   22   22
-Morrigi                                 DEShield     1       39    5   22   22
-Morrigi                                 DEShield     2       69   42   22   22
-Morrigi                                 DEShield     3       64    5   32   32
 
 Morrigi                             DEWildWeasel     0       91   26   22   22
 Morrigi                             DEWildWeasel     1       46   26   22   22
@@ -2974,6 +2820,14 @@ Morrigi                              DEFreighter     1       84    6   22   22
 Morrigi                              DEFreighter     2       43   78   32   32
 Morrigi                              DEFreighter     3       84   78   32   32
 
+Morrigi                             DEFreighterQ     0       20   12   22   22
+Morrigi                             DEFreighterQ     1      119   12   22   22
+Morrigi                             DEFreighterQ     2       44   47   32   32
+Morrigi                             DEFreighterQ     3       84   47   32   32
+Morrigi                             DEFreighterQ     4       40   82   32   32
+Morrigi                             DEFreighterQ     5       89   17   22   22
+Morrigi                             DEFreighterQ     6       49   17   22   22
+
 Morrigi                              CRFreighter     0       54    6   22   22
 Morrigi                              CRFreighter     1       84    6   22   22
 Morrigi                              CRFreighter     2       43   78   32   32
@@ -2992,8 +2846,6 @@ Morrigi                                    DEAIC     1       69   52   22   22
 
 Morrigi                             DEHammerhead     0       69   25   22   22
 Morrigi                             DEHammerhead     1       69   52   22   22
-
-Morrigi                            DEFireControl     0       69   92   22   22
 
 Morrigi                               DEDeepScan     0       69   92   22   22
 
@@ -3094,10 +2946,6 @@ Morrigi                                 CRBiowar     4      104   57   22   22
 
 Morrigi                               CRCloaking     0       64   56   32   32
 Morrigi                               CRCloaking     1       64   17   32   32
-
-Morrigi                            CRFireControl     0       69   72   22   22
-Morrigi                            CRFireControl     1       69    9   22   22
-Morrigi                            CRFireControl     2       69   48   22   22
 
 Morrigi                               CRAbsorber     0       64   26   32   32
 Morrigi                               CRAbsorber     1       64   60   32   32
@@ -3205,14 +3053,6 @@ Morrigi                               CRGravboat     9        0   82   32   32
 Morrigi                               CRGravboat    10      129   82   32   32
 Morrigi                               CRGravboat    11       34   82   32   32
 Morrigi                               CRGravboat    12       95   82   32   32
-
-Morrigi                                 CRShield     0       84   36   22   22
-Morrigi                                 CRShield     1       54   36   22   22
-Morrigi                                 CRShield     2       64   60   32   32
-
-Morrigi                         CRDeepScanShield     0       84   36   22   22
-Morrigi                         CRDeepScanShield     1       54   36   22   22
-Morrigi                         CRDeepScanShield     2       64   60   32   32
 
 Morrigi                              CRDisruptor     0       49   63   22   22
 Morrigi                              CRDisruptor     1       69   40   22   22

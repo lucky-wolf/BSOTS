@@ -8,7 +8,7 @@ shipsection
 	health					880
 	mass					1150
 	cost					5000
-	maintenance_cost		300
+	maintenance_cost		250
 	cpoints					1472
 
 	requires				IND_DEHmrHead

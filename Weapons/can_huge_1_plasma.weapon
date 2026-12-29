@@ -12,7 +12,7 @@ weapon
 	turretsize					large
 
 	requires					WEP_DualPlsmCan
-	cost						5400	// 3x
+	cost						1800	// 3x
 
 	burst_volleys				1
 	recharge_time				8		// 1.33
@@ -56,15 +56,15 @@ weapon
 		{
 			pb_range		400		// 20% of range
 			pb_range_dev	3
-			pb_range_dam	100
+			pb_range_dam	120
 
 			eff_range		1400		// 70% of range
 			eff_range_dev	4
-			eff_range_dam	180
+			eff_range_dam	216
 
 			max_range		2000
 			max_range_dev	5
-			max_range_dam	100
+			max_range_dam	120
 		}
 
 		dam_pop							4100
@@ -72,7 +72,7 @@ weapon
 		dam_terra						0.0000095
 	}
 
-	dam_est			550
+	dam_est			270
 
 	rating_frate	5
 	rating_dam		7

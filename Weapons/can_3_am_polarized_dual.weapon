@@ -15,7 +15,7 @@ weapon
 
 	requires					WEP_PolAm
 	requires					WEP_DualAmCan
-	cost						45000	// 3x
+	cost						15000	// 3x
 
 	burst_volleys				1
 	recharge_time				8		// 1.33

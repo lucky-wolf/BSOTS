@@ -81,7 +81,7 @@ Scout, Heavy		   CR		Moderately armed long-range explorer
 Ballistic weapons' Mass (AP = .5x):
 
 NAME		   BSOTS	SOTS
-Shotgun PD		   1	   -
+Shotgun PD		   5	   -
 PD				   5	  40
 Small			  50	 100
 Medium			 100	 250

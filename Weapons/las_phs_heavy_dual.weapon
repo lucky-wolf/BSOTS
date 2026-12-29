@@ -14,7 +14,7 @@ weapon
 	turretsize					medium
 
 	requires					WEP_DualHvyPhas
-	cost						45000	// 3x
+	cost						15000	// 3x
 
 	burst_volleys				1
 	volley_duration				1.0

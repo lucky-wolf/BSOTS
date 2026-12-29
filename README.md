@@ -125,7 +125,7 @@ Is majorly nerfed.
 ### Orbital Stations
 - Are somewhat cheaper, require less maintenance, and are available earlier in the game.
 - Depending on the conditions of the games you set up, you should be able to build up your core worlds more extensively into fast-ship production centers or trade hubs.
-- They require 250k Imperial plus 1k civilian population so you can build them sooner on a developing world compared to vanilla.
+- Each station requires 750 million Imperial plus 1k civilian population.
 - You are still limited to 4 stations per world, maximum, subject to total population at each world.
 - Deep-space constructors appear early in the industrial tree.
 - There are destroyer construction ships you can design and build which are slower at building compared to their larger cruiser sized cousins, but are available much earlier in the game.
@@ -154,7 +154,10 @@ There are two additional types of drones:
 - They are horribly expensive, however, so you're not guaranteed to be able to afford even one.
 
 ### Trade
-- Has been removed from the game due to its tedium and myriad bugs and exploits.
+- Freighters, trade routes and trade stations are available to every race except the Zuul, who have no trade ships.
+- Only the Morrigi can build the big freighters (Mega and Q-Mega).
+- The Q-Small is a small freighter with four more light turrets and one more medium gun, for every race that has freighters. It has its own tech, Q-Small Construction.
+- Commerce raiding is still disabled.
 
 ### Racial Affinity
 - Hiver: mines, drones, COL, missiles (esp. standard and small), ballistics (esp. bursters), armor, stealth, plasma torpedoes

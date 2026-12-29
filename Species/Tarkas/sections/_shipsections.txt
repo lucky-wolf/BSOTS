@@ -167,3 +167,5 @@
 166	_HunterShip_Antimatter.shipsection
 167	_HunterShip_Fusion.shipsection
 168	_Spy.shipsection
+169	DEColonySuspended.shipsection
+170	DEFreighterQ.shipsection

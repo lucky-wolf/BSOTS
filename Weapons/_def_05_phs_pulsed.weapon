@@ -38,7 +38,7 @@ weapon
 	fc_controllable				false
 	fc_holdsfire				false
 
-	range						1000
+	range						1200
 	range_planet				0
 
 	bolt
@@ -52,17 +52,17 @@ weapon
 
 		rangetable
 		{
-			pb_range		500
+			pb_range		600
 			pb_range_dev	.01
-			pb_range_dam	20
+			pb_range_dam	23
 
-			eff_range		750
+			eff_range		900
 			eff_range_dev	.02
-			eff_range_dam	20			// 20 * 3 / 1.5 = 40dps
+			eff_range_dam	23			// 23 * 2 / 1.5 = 30.7 dps
 
-			max_range		1000
+			max_range		1200
 			max_range_dev	.03
-			max_range_dam	20
+			max_range_dam	23
 		}
 
 		effect							effects/PulsedPhaser_bullet.effect

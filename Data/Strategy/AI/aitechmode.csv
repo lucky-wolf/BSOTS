@@ -107,6 +107,8 @@ IND_MegFrght,e
 IND_MegFrght,w
 IND_ModCon,e
 IND_ModCon,w
+IND_QSmall,e
+IND_QSmall,w
 ################ Drones  ###############
 DRN_AdvFrm,e
 DRN_AdvFrm,w
@@ -402,8 +404,10 @@ WEP_DualAdvLas,w
 WEP_DualAmCan,w
 WEP_DualAutCan,w
 WEP_DualBmr,w
+WEP_DualDsrCan,w
 WEP_DualFusCan,w
 WEP_DualGauss,w
+WEP_DualGravBm,w
 WEP_DualHvyAutCan,w
 WEP_DualHvyDrvr,w
 WEP_DualHvyMsl,w
@@ -412,14 +416,19 @@ WEP_DualHvyPlsPhas,w
 WEP_DualLas,w
 WEP_DualLtAutCan,w
 WEP_DualMasDrvr,w
+WEP_DualMesBm,w
 WEP_DualMsl,w
+WEP_DualNeutBm,w
 WEP_DualPhas,w
 WEP_DualPlsmCan,w
 WEP_DualPlsPhas,w
+WEP_DualPosiBm,w
+WEP_DualPulGrvBm,w
 WEP_DualSmMis,w
 WEP_Emitr,w
 WEP_EmitrPD,w
 WEP_EmPulse,w
+WEP_EmtAdv,w
 WEP_EmtPrj,w
 WEP_ErgDrain,w
 WEP_FMsl,w

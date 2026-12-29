@@ -8,7 +8,7 @@ shipsection
 	health					752
 	mass					900
 	cost					1800
-	maintenance_cost		300
+	maintenance_cost		200
 	cpoints					920
 
 	option	IND_StlthArm

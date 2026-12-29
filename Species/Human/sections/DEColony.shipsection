@@ -9,7 +9,7 @@ shipsection
 	health					320
 	mass					3000
 	cost					20000
-	maintenance_cost		300
+	maintenance_cost		900
 	cpoints					4224
 	preview_ofs				"0 0 2.2"
 
@@ -33,7 +33,6 @@ shipsection
 		option	IND_QrkRes
 		option	IND_AdmAly
 	}
-	option	BIO_SpndAni
 
 	option
 	{

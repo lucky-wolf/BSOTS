@@ -82,7 +82,7 @@ weapon
 		dam_terra						0.000125
 	}
 
-	dam_est			30
+	dam_est			60
 
 	rating_frate	1
 	rating_dam		2

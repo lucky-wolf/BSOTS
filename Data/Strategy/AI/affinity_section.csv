@@ -92,6 +92,11 @@ DEFreighter,hiver,freighter
 DEFreighter,liir,freighter
 DEFreighter,tarkas,freighter
 DEFreighter,morrigi,freighter
+DEFreighterQ,human,freighter
+DEFreighterQ,hiver,freighter
+DEFreighterQ,liir,freighter
+DEFreighterQ,tarkas,freighter
+DEFreighterQ,morrigi,freighter
 CRFreighterQ,human,freighter
 CRFreighterQ,hiver,freighter
 CRFreighterQ,liir,freighter
@@ -112,9 +117,19 @@ _DroneMinelayer,any,minelayer
 
 # colonizers
 DEColony,any,colonize
+DEColonySuspended,hiver,colonize
+DEColonySuspended,human,colonize
+DEColonySuspended,liir,colonize
+DEColonySuspended,morrigi,colonize
+DEColonySuspended,tarkas,colonize
 CRBiomeColonizer,any,colonize
 
 DEColony,any,colonize_cheap
+DEColonySuspended,hiver,colonize_cheap
+DEColonySuspended,human,colonize_cheap
+DEColonySuspended,liir,colonize_cheap
+DEColonySuspended,morrigi,colonize_cheap
+DEColonySuspended,tarkas,colonize_cheap
 CRBiomeColonizer,any,colonize_cheap
 
 # gate
@@ -230,6 +245,9 @@ CRBiowar,human,planet_attack
 DNBiowar,liir,planet_attack
 DEBiowar,liir,planet_attack
 CRBiowar,liir,planet_attack
+DNBiowar,morrigi,planet_attack
+DEBiowar,morrigi,planet_attack
+CRBiowar,morrigi,planet_attack
 DNBiowar,tarkas,planet_attack
 DEBiowar,tarkas,planet_attack
 CRBiowar,tarkas,planet_attack

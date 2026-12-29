@@ -15,7 +15,7 @@ weapon
 
 	requires					WEP_PolFus
 	requires					WEP_DualFusCan
-	cost						27000	// 3x
+	cost						9000	// 3x
 
 	burst_volleys				1
 	recharge_time				8		// 1.33

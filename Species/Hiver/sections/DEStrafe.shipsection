@@ -8,7 +8,7 @@ shipsection
 	health					720
 	mass					1100
 	cost					3800
-	maintenance_cost		300
+	maintenance_cost		350
 	cpoints					1560
 
 	requires				IND_DEStrafe

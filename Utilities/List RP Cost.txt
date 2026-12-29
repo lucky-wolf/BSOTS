@@ -17,7 +17,7 @@
       WEP_Dsrptr	12600
       WEP_RedLas	1440
       WEP_RedBmr	1440
-       WEP_PrtBm	10800
+       WEP_PrtBm	9000
      WEP_PlsmCan	9000
      WEP_LtEmitr	9000
       WEP_GsDrvr	3600
@@ -66,6 +66,7 @@
        WEP_SmMis	9000
        WEP_DFMsl	9000
       WEP_CorMsl	15000
+      WEP_NanMsl	50000
       WEP_HvyMsl	15000
       WEP_GmaWhd	9000
        WEP_DFMsl	9000
@@ -73,7 +74,7 @@
       WEP_HvyMsl	15000
       WEP_FusWhd	30000
        WEP_DFMsl	9000
-     WEP_NukMine	0
+     WEP_NukMine	1440
      WEP_FusMine	20000
       WEP_HvyMsl	15000
   WEP_DualHvyMsl	30000
@@ -91,7 +92,7 @@
         DRV_Ints	12000
       WEP_MWPMsl	0
      WEP_DualMsl	30000
-       DRV_SmMis	10800
+       WEP_SmMis	12000
    WEP_DualSmMis	30000
       WEP_NanMsl	50000
      BIO_SmrtNan	75000
@@ -142,15 +143,17 @@
       WEP_MesTrp	675000
       WEP_KelTrp	450000
       WEP_FusTrp	48000
+     WEP_DtFsTrp	112500
        WEP_AmTrp	450000
      WEP_DtAmTrp	540000
      WEP_DtAmTrp	675000
      WEP_EmPulse	12000
-      WEP_DsrPrj	12600
-      WEP_HvyDsr	9000
-   WEP_DsrptrWhp	1800
-      WEP_DsrCan	9000
+      WEP_DsrPrj	12000
    WEP_HvyDsrCan	12000
+      WEP_DsrCan	12000
+   WEP_DsrptrWhp	0
+  WEP_DualDsrCan	14400
+      WEP_IntCan	40000
       WEP_PlsTrp	48000
       WEP_IntCan	40000
    WEP_HvyIntCan	72000
@@ -182,8 +185,8 @@
        WEP_Emitr	12500
      WEP_EmitrPD	9000
     WEP_HvyEmitr	40000
-      WEP_EmtPrj	75000
-      WEP_EmtAdv	0
+      WEP_EmtPrj	0
+      WEP_EmtAdv	450000
       WEP_GrnBmr	3600
        WEP_PDBmr	3600
        WEP_UvBmr	9000
@@ -236,22 +239,21 @@ WEP_DualPulGrvBm	900000
    WEP_DualMesBm	675000
   WEP_DualGravBm	750000
 WEP_DualPulGrvBm	900000
-   WEP_PDShotgun	14400
+   WEP_PDShotgun	7200
        WEP_PDBal	3600
      WEP_APGauss	3600
-     WEP_MasDrvr	10800
+     WEP_MasDrvr	9000
   WEP_SnpCanDrvr	3600
    WEP_DualGauss	18000
      WEP_VRFtech	3600
-   WEP_APMasDrvr	10800
-  WEP_SnpMasDrvr	10800
+   WEP_APMasDrvr	9000
+  WEP_SnpMasDrvr	9000
  WEP_DualMasDrvr	28800
-    WEP_SldBrstr	75000
    WEP_BrstrDrvr	40000
     WEP_ShldDrvr	40000
-   WEP_APMasDrvr	10800
+   WEP_APMasDrvr	9000
      WEP_HvyDrvr	40000
-  WEP_SnpMasDrvr	10800
+  WEP_SnpMasDrvr	9000
  WEP_DualMasDrvr	28800
    WEP_APHvyDrvr	40000
   WEP_SnpHvyDrvr	40000
@@ -265,11 +267,11 @@ WEP_DualPulGrvBm	900000
   WEP_TriHvyDrvr	337500
     WEP_LtAutCan	3600
       WEP_AccAmp	40000
-    WEP_StrmDrvr	10800
+    WEP_StrmDrvr	9000
       WEP_AutCan	12000
      WEP_RailGun	450000
    WEP_HStrmDrvr	40000
-      WEP_AutCan	10800
+      WEP_AutCan	9000
 WEP_DualLtAutCan	9000
    WEP_HvyAutCan	40000
   WEP_DualAutCan	28800
@@ -319,13 +321,13 @@ WEP_APHugeStrmDrvr	270000
      XNC_ProfHvr	40000
       XNC_IncTrk	6480
      XNC_AdctTrk	36000
-     XNC_TempTrk	10800
+     XNC_TempTrk	9000
       XNC_SubTrk	24000
       XNC_AccTrk	40000
      XNC_ProfTrk	32000
-      XNC_IncLir	10800
+      XNC_IncLir	9000
      XNC_AdctLir	24000
-     XNC_TempLir	10800
+     XNC_TempLir	9000
       XNC_SubLir	36000
       XNC_AccLir	50000
      XNC_ProfLir	36000
@@ -341,35 +343,35 @@ WEP_APHugeStrmDrvr	270000
     IND_DEConstr	2520
       IND_TrkStl	3600
     IND_StlthArm	2520
-     IND_SpnlMnt	0
-    IND_DEWarEng	0
-    IND_DEStrafe	0
-   IND_DEHmrHead	0
-  IND_DEInvasion	0
+     IND_SpnlMnt	1440
+    IND_DEWarEng	1440
+    IND_DEStrafe	1440
+   IND_DEHmrHead	1440
+  IND_DEInvasion	1440
        IND_DESat	0
      IND_MineSat	0
       IND_OrbDry	14400
-    IND_ShipYard	0
-      IND_AstMon	0
-      IND_CmdStn	0
-      IND_HabStn	0
-      IND_SenStn	0
-    IND_TradeStn	0
-      IND_SciStn	0
+    IND_ShipYard	4320
+      IND_AstMon	4320
+      IND_CmdStn	4320
+      IND_HabStn	4320
+      IND_SenStn	4320
+    IND_TradeStn	4320
+      IND_SciStn	4320
      IND_HvyPlat	40000
-      IND_AtProc	10800
+      IND_AtProc	12000
        IND_Decon	0
-     IND_AstMine	10800
+     IND_AstMine	12000
     IND_CruisCon	50000
     IND_PlyAlloy	12000
      IND_RefCoat	12000
     IND_SlvgTech	13500
       IND_MsMine	9000
       IND_BrdPod	9000
-    IND_CRWarEng	0
-    IND_CRStrafe	0
-   IND_CRHmrHead	0
-  IND_CRInvasion	0
+    IND_CRWarEng	9000
+    IND_CRStrafe	9000
+   IND_CRHmrHead	9000
+  IND_CRInvasion	9000
        DRN_Squad	0
        IND_CRSat	0
       IND_MagLat	40000
@@ -384,7 +386,7 @@ WEP_APHugeStrmDrvr	270000
      IND_HrdElec	135000
      IND_AdvEWAR	225000
       IND_ArcCon	40000
-    IND_DNWarEng	0
+    IND_DNWarEng	50000
      WEP_SgeDrvr	50000
      DRN_BtlRdrs	50000
      DRN_WingMan	0
@@ -425,6 +427,10 @@ WEP_APHugeStrmDrvr	270000
         DRN_Cmbt	3600
       WEP_PDtech	9000
      IND_PredGun	20000
+          CCC_AI	225000
+     CCC_AIAdmin	225000
+       CCC_AIFac	225000
+     CCC_AIFrCon	75000
       DRN_AdvFrm	40000
          DRN_COL	20000
         DRN_Sats	0
@@ -433,13 +439,25 @@ WEP_APHugeStrmDrvr	270000
      DRN_Assault	40000
         DRN_Mine	40000
      DRN_WingMan	0
+          CCC_AI	225000
+     CCC_AIAdmin	225000
+       CCC_AIFac	225000
+     CCC_AIFrCon	75000
      DRN_CrakCOL	22000
        DRN_TPCOL	34000
       DRN_CryCOL	22000
      CCC_CmbtAlg	25000
       CCC_DatSyn	50000
      CCC_HoloTac	75000
+          CCC_AI	225000
+     CCC_AIAdmin	225000
+       CCC_AIFac	225000
+     CCC_AIFrCon	75000
       CCC_ArmCom	225000
+          CCC_AI	225000
+     CCC_AIAdmin	225000
+       CCC_AIFac	225000
+     CCC_AIFrCon	75000
        CCC_FCCom	450000
       IND_MltFlg	0
       CCC_AIVrus	225000

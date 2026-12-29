@@ -15,7 +15,7 @@ weapon
 
 	requires					WEP_PolPlsm
 	requires					WEP_DualPlsmCan
-	cost						5400	// 3x
+	cost						1800	// 3x
 
 	burst_volleys				1
 	recharge_time				8		// 1.33

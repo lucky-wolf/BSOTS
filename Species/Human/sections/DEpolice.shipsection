@@ -10,7 +10,7 @@ shipsection
 	health					1760
 	mass					2500
 	cost					21000
-	maintenance_cost		300
+	maintenance_cost		200
 	cpoints					4000
 
 	police 1

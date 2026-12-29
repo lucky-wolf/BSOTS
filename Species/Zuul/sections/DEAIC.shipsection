@@ -8,8 +8,8 @@ shipsection
 	aicontrol true
 	health					800
 	mass					600
-	cost					30000
-	maintenance_cost		300
+	cost					2500
+	maintenance_cost		100
 	cpoints					640
 	rebelai_scanrange				8
 	rebelai_tacticalsensorrange		6200

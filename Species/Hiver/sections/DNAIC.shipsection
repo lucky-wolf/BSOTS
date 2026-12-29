@@ -9,8 +9,8 @@ shipsection
 
 	health					19200			// 3x vanilla
 	mass					20000
-	cost					350000
-	maintenance_cost		15000
+	cost					450000
+	maintenance_cost		7500
 	cpoints					16000
 	crew					35
 

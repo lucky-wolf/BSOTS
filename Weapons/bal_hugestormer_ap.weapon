@@ -12,7 +12,7 @@ weapon
 	munitionsize				large
 
 	requires					WEP_APHugeStrmDrvr
-	cost						5000
+	cost						10000
 
 	burst_volleys				10
 	volley_period				.1
@@ -80,7 +80,7 @@ weapon
 		dam_terra						0.00001
 	}
 
-	dam_est			650
+	dam_est			910
 
 	rating_frate	4
 	rating_dam		6

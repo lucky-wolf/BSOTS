@@ -63,7 +63,7 @@ shipsection
 
 		mount
 		{
-			node gunnode01
+			node Engine
 			min_azimuth 0
 			max_azimuth 0
 			min_inclination 0
@@ -75,15 +75,9 @@ shipsection
 
 	thruster
 	{
-		node EngineNode01
+		node Engine
 		effect effects/HumanShuttle_Thrust.effect
 		idle_effect effects/HumanShuttle_Idle.effect
 	}
 
-	thruster
-	{
-		node EngineNode02
-		effect effects/HumanShuttle_Thrust.effect
-		idle_effect effects/HumanShuttle_Idle.effect
-	}
 }

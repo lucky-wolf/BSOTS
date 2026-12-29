@@ -37,8 +37,8 @@ weapon
 	fc_controllable				true
 	fc_holdsfire				true
 
-	range						1200	// 780
-	range_planet				750
+	range						750	// 780
+	range_planet				1200
 
 	bolt
 	{

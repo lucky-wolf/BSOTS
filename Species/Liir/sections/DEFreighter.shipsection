@@ -8,7 +8,7 @@ shipsection
 	health 6400			// stock has CR and DE reversed (DE is normally 3k)
 	mass 13000
 	cost 50000
-	maintenance_cost		300
+	maintenance_cost		200
 	cpoints 12000
 
 	freighter 1

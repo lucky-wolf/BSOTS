@@ -1,0 +1,190 @@
+shipsection
+{
+	model Species/Morrigi/art/sections/CrfreighterQ.X
+	preview_ofs "-70 -250 0"
+	section_type mission
+	section_class destroyer
+
+	requires DRV_Fissn
+	requires DRV_VdCtr
+	requires CCC_FTLEcon
+	requires IND_QSmall
+
+	health 7200
+	mass 15000
+	cost 75000
+	maintenance_cost		200
+	cpoints 15000
+	crew 0
+
+	freighter 1
+	autonomous true	// actually means this is a ship with only a mission section
+	ftlspeed 3
+	range	15
+
+	anim
+	{
+		name "combatready"
+		event "CombatReady"
+		start_frame "0"
+		speed_scale "2"
+		loop "1"
+	}
+
+	anim
+	{
+		name "combatready"
+		event "CombatRest"
+		start_frame "end"
+		speed_scale "-2"
+		loop "1"
+	}
+
+	// movement and toughness as DEFreighter; the hull and gun nodes are the Q-Mega's
+
+	netforcelimits
+	{
+		force_forward		55000
+		force_right			55000
+		force_up			55000
+
+		torque_yaw			6e+7
+		torque_pitch		6e+7
+		torque_roll			6e+7
+
+		speed				64.2125
+		rotspeed			30
+	}
+
+	bank
+	{
+		turretclass standard
+		turretsize small
+
+		mount
+		{
+			node LightGunNode01
+			min_azimuth -160
+			max_azimuth 1
+			min_inclination -10
+			max_inclination 90
+			home_inclination 0
+		}
+	}
+
+	bank
+	{
+		turretclass standard
+		turretsize small
+
+		mount
+		{
+			node LightGunNode02
+			min_azimuth 160
+			max_azimuth -1
+			min_inclination -10
+			max_inclination 90
+			home_inclination 0
+		}
+	}
+
+	bank
+	{
+		turretclass standard
+		turretsize medium
+
+		mount
+		{
+			node MediumGunNode01
+			min_azimuth 1
+			max_azimuth -160
+			min_inclination -10
+			max_inclination 90
+			home_inclination 0
+		}
+	}
+
+	bank
+	{
+		turretclass standard
+		turretsize medium
+
+		mount
+		{
+			node MediumGunNode02
+			min_azimuth -1
+			max_azimuth 160
+			min_inclination -10
+			max_inclination 90
+			home_inclination 0
+		}
+	}
+
+	bank
+	{
+		turretclass standard
+		turretsize medium
+
+		mount
+		{
+			node MediumGunNode09
+			min_azimuth -60
+			max_azimuth 80
+			min_inclination -10
+			max_inclination 90
+			home_inclination 0
+		}
+	}
+
+	bank
+	{
+		turretclass standard
+		turretsize small
+
+		mount
+		{
+			node MediumGunNode05
+			min_azimuth 80
+			max_azimuth -80
+			min_inclination -10
+			max_inclination 90
+			home_inclination 0
+		}
+
+		mount
+		{
+			node MediumGunNode06
+			min_azimuth 80
+			max_azimuth -80
+			min_inclination -10
+			max_inclination 90
+			home_inclination 0
+		}
+	}
+
+	bank
+	{
+		turretclass standard
+		turretsize small
+
+		mount
+		{
+			node MediumGunNode07
+			min_azimuth 80
+			max_azimuth -80
+			min_inclination -10
+			max_inclination 90
+			home_inclination 0
+		}
+
+		mount
+		{
+			node MediumGunNode08
+			min_azimuth 80
+			max_azimuth -80
+			min_inclination -10
+			max_inclination 90
+			home_inclination 0
+		}
+	}
+}

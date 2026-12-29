@@ -11,7 +11,7 @@ shipsection
 	health					800
 	mass					900
 	cost					9000
-	maintenance_cost		300
+	maintenance_cost		400
 	cpoints					928
 
 	requires				CCC_AdvSens

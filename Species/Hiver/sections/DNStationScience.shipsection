@@ -14,7 +14,7 @@ shipsection
 	health				22400
 	mass				100000
 	cost				337500
-	maintenance_cost	10000
+	maintenance_cost	5000
 	cpoints				24000
 	crew				80
 	entity_class		"Station"

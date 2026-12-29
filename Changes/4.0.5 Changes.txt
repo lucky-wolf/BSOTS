@@ -1,0 +1,5 @@
+4.0.5:
+	Fixed Hiver Triple Barrel Huge Turret model (H/T @Zern)
+	Dumbfire rockets and stormers should be able to fire normally again (H/T @Zern)
+	Nerfed range, accuracy and damage of autocanons (H/T @Zern)
+	Normalized police ships speed to 120 (H/T @Zern)

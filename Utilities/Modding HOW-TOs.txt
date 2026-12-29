@@ -8,8 +8,8 @@ Costs: Calibri 12 bold, yellow
 Add a shipsection:
 -------------------
 Add the .shipsection
-Add entry in _sections.txt
-Add it to Data\Strategy\AI\section_affinity
+Add entry in _shipsections.txt
+Add it to Data\Strategy\AI\affinity_section.csv
 Add it to GUI\WeaponIconPlacements.txt
 Add it 2x to Locale\EN\Strings.csv
 (use session.log to help you figure out what is missing, and where to find it...)

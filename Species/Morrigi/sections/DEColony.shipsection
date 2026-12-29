@@ -10,7 +10,7 @@ shipsection
 	health					480
 	mass					3000
 	cost					24200
-	maintenance_cost		300
+	maintenance_cost		900
 	cpoints					4544
 
 	colonizer_pop			150
@@ -34,7 +34,6 @@ shipsection
 		option	IND_AdmAly
 	}
 
-	option	BIO_SpndAni
 
 	option
 	{

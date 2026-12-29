@@ -780,7 +780,7 @@ tech
 	}
 	weapon
 	{
-		filename  "Weapons/min_3_am_implo.weapon"
+		filename  "Weapons/min_3_am_mplo.weapon"
 	}
 }
 
@@ -1094,7 +1094,7 @@ tech
 	requires	GRP_DECRDN
 
 	allows		"WEP_DualMsl	RP:30000	Human:80 	Zuul:40 	Hiver:80 	Tarkas:80 	Liir:40 	Morrigi:80"
-	allows		"DRV_SmMis		RP:12000	Human:80 	Zuul:40 	Hiver:80 	Tarkas:90 	Liir:40 	Morrigi:80"
+	allows		"WEP_SmMis		RP:0	Human:80 	Zuul:40 	Hiver:80 	Tarkas:90 	Liir:40 	Morrigi:80"
 
 	ship
 	{
@@ -1204,7 +1204,7 @@ tech
 	}
 	weapon
 	{
-		filename  "Weapons/mis_special_cor_nano.weapon"
+		filename  "Weapons/mis_special_cor.weapon"
 	}
 }
 
@@ -4589,12 +4589,10 @@ tech
 {
 	name		"CCC_FTLEcon"	// FTL Economics (Trade)
 
-//	allows		"IND_ModCon		RP:2520		Human:100 	Zuul:0  	Hiver:85 	Tarkas:95 	Liir:45 	Morrigi:100"
+	allows		"IND_ModCon		RP:2520		Human:0  	Zuul:0  	Hiver:0  	Tarkas:0  	Liir:0  	Morrigi:100"	// big freighters are Morrigi only
+	allows		"IND_QSmall		RP:1260		Human:100 	Zuul:0  	Hiver:100 	Tarkas:100 	Liir:100 	Morrigi:100"	// armed small freighter
 //	allows		"CCC_ComRaid	RP:2160		Human:100 	Zuul:0  	Hiver:0  	Tarkas:100 	Liir:100 	Morrigi:100"
-//	allows		"IND_MegFrght	RP:0		Human:0 	Zuul:0  	Hiver:0  	Tarkas:0 	Liir:0	 	Morrigi:100"
-
-//	requires	"IND_Hidden"		// force this to be unavailable	// Steamlined: no trade except Morrigi
-	requires	"DRV_VdCtr"		// Morrigi only
+	allows		"IND_MegFrght	RP:0		Human:0 	Zuul:0  	Hiver:0  	Tarkas:0 	Liir:0	 	Morrigi:100"
 
 	ship
 	{
@@ -4621,8 +4619,9 @@ tech
 
 tech
 {
-	name		"IND_ModCon"	// Q-Ship Construction (Modular Construction)
+	name		"IND_ModCon"	// Q-Mega Construction (Modular Construction)
 
+	requires	"DRV_VdCtr"		// Morrigi only
 	requires	GRP_DECRDN		// some form of battle construction
 
 	ship
@@ -4639,6 +4638,7 @@ tech
 {
 	name		"IND_MegFrght"	// Mega-Freighter Construction
 
+	requires	"DRV_VdCtr"		// Morrigi only
 	requires	"IND_CruisCon"
 
 	ship
@@ -7157,4 +7157,21 @@ tech
 	family		"DRN"
 	threat		3
 	type		P
+}
+
+// kept at the end of the file so that the techs above keep their positions
+tech
+{
+	name		"IND_QSmall"	// Q-Small Construction
+
+	requires	"CCC_FTLEcon"
+
+	ship
+	{
+		section DEFreighterQ
+	}
+	strategy
+	{
+		inc TECHBEN_DEFENCEPIRATE
+	}
 }

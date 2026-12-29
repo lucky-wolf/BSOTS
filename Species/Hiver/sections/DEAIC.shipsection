@@ -9,8 +9,8 @@ shipsection
 
 	health					1280
 	mass					1000
-	cost					35000
-	maintenance_cost		300
+	cost					4500
+	maintenance_cost		100
 	cpoints					800
 
 	rebelai_scanrange				6
