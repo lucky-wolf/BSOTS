@@ -1,8 +1,11 @@
 # Bastard Sword of the Stars
 
+Current version: 5.0
+
 - [Bastard Sword of the Stars](#bastard-sword-of-the-stars)
   - [Credits](#credits)
   - [Recent Fixes](#recent-fixes)
+    - [5.0](#50)
     - [4.0.6](#406)
     - [4.0.5](#405)
   - [Major Rules Changes](#major-rules-changes)
@@ -45,6 +48,53 @@ Much appreciation to all of the authors of various mods, contributors to BSOTS, 
 | Zern           | Bug fixes and assistance with long-term maintenance.                                                                |
 
 ## Recent Fixes
+
+### 5.0
+Start a new game for this version. The tech tree has changed, so older saves may not work properly.
+
+**Trade and freighters**
+- Trade is back for Humans, Hivers, Liir and Tarkas as well as the Morrigi. FTL Economics unlocks freighters, trade routes and trade stations. The Zuul still cannot trade.
+- Each trade route takes up to 5 freighters (was 1), and income is paid per freighter: 5,000 for a small freighter (was 10,000) and 15,000 for a Mega (was 10,000).
+- Only the Morrigi can build the big freighters, Mega and Q-Mega (formerly Q-Ship).
+- New ship: the Q-Small, a small freighter with four more light turrets and one more medium gun. It is unlocked by its own new tech, Q-Small Construction.
+- Known issue: the Q-Mega is set to earn 15,000, but it is classed as a destroyer, so it probably earns 5,000.
+
+**Colonization**
+- The Colonizer section now costs 900 maintenance (was 300). The Zuul still pay 300.
+- New ship section: "Colonizer, Suspended Animation", for every race except the Zuul. It needs the Suspended Animation tech, carries five times the colonists, costs 300 maintenance, and its build price is 40% higher. It replaces the Suspended Animation option on the normal Colonizer.
+
+**Maintenance and ship costs**
+- Section descriptions now show their maintenance cost.
+- All stations cost 5,000 maintenance. Most were 10,000, and a few ranged from 0 to 100,000.
+- Small freighters and Local Patrol ships cost 200 (was 300), and the Mega freighter costs 2,000 (was 3,000).
+- Bridge maintenance now depends on the type of bridge instead of being the same for all. AI, standard and Battle bridges are cheaper on destroyers and cruisers; Strafe, Deep Scan, Barrage, Assault, Deflector, Reflector, Energy Absorber and Cloaking bridges cost more.
+- AI bridges cost 2.5 times the standard bridge to build. That is much cheaper than before on destroyers and cruisers, and more expensive on dreadnoughts for most races.
+- Fixed the maintenance of the Hiver Constructor II (now 2,500) and the Human "Battle, War" cruiser section (now 3,000).
+
+**Weapons**
+- Point Defense Phaser: range 1,000 (was 575) and 25% more damage.
+- Point Defense Pulsed Phaser: range 1,200 (was 1,000) and 15% more damage.
+- Triple Plasma, Fusion and Antimatter Cannons, including the polarized versions, do 20% more damage to ships.
+- Huge Stormers and Huge AP Stormers cost 10,000 (was 5,000).
+- Corrected prices: Dual Fast Multi-Warhead Missile 24,000 (was 8,000), Spinal Heavy Antimatter Cannon 25,000 (was 7,000), and Dual Heavy Phasers and Dual Heavy Pulsed Phasers 15,000 (was 45,000).
+- Corrected prices: polarized dual and triple cannons and the Triple Plasma Cannon cost a third of what they did.
+- Fixed the Dual Medium Autocannon, whose ship and planet ranges were swapped.
+
+**System Killer**
+- Appears from turn 200 (was 150), only on maps with at least 100 systems (was 50), and has 100,000 health (was 140,000).
+
+**Computer players**
+- Corrected the damage estimates the AI uses to choose weapons, so it should make better choices.
+- The AI can now research the Advanced Emitter and more of the dual beam weapons.
+- Morrigi bio-war ships are on the AI list for attacking planets.
+
+**Other fixes**
+- Morrigi heavy and bomber drones, and the minelayer drones of every race, now use weapon positions that exist on their models.
+- Fixed the turning limits of four guns each on the Morrigi Escort and Electronic Warfare cruisers.
+- The Implosion Mine, Corrosive Missile and small missile techs now point to the right entries.
+- Fixed the hit effect of the Point Defense X-Ray Beamer and the engine sound of the System Killer.
+- Fixed the odd size of the atmosphere texture for ideal Hiver planets.
+- Fixed a missing quote in the Fast Missiles description that could hide the text after it.
 
 ### 4.0.6
 - Improved icons for Photonic Torps I, II and III
@@ -137,6 +187,7 @@ Is majorly nerfed.
 - Zuul do not get this feature - they must expand rapidly or they will be dealing with enemies who are extremely well established (although conquering such worlds will aid them as any other).
 - Population growth factors are slower than in vanilla.  This will also slow world-growth, and give a longer period of time in which they are vulnerable for most races (Zuul, and to a lesser extent, Hiver, will see little change due their natural high reproduction rates).
 - DE colonizers are slightly better than in vanilla in order to reduce micro-management a bit.
+- Suspended Animation unlocks a separate colonizer section that carries five times the colonists for a third of the maintenance.
 
 ### Artificial Intelligence
 - Is wickedly more expensive.
@@ -157,6 +208,7 @@ There are two additional types of drones:
 - Freighters, trade routes and trade stations are available to every race except the Zuul, who have no trade ships.
 - Only the Morrigi can build the big freighters (Mega and Q-Mega).
 - The Q-Small is a small freighter with four more light turrets and one more medium gun, for every race that has freighters. It has its own tech, Q-Small Construction.
+- Each trade route takes up to 5 freighters, and each freighter earns its own income.
 - Commerce raiding is still disabled.
 
 ### Racial Affinity
